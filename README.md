@@ -82,7 +82,7 @@ The left stick works like the D-pad.
 | Catalogue | `←→` / `Y` switch section (Pokédex, Habitats, Crafting, Cooking), `↑↓` move, `L/R` page, `A` complete the entry (Pokédex/Habitats can also be marked seen/discovered), `X` complete the whole section or search, `B` clear search |
 | Photo Ops | `A` load `SCSHDAT.BIN` or open the challenge options (reset, undo all resets), `←→` / `Y` switch between challenges and frames/filters, `↑↓` move, `L/R` page. Reset asks for confirmation and writes `SCSHDAT.BIN` and/or `CMNDAT.BIN` as needed |
 | Flags | `↑↓` move, `L/R` page, `A` toggle (the first time only warns), `X` search, `Y` known/all, `B` clear search |
-| Backups | `↑↓` move, `L/R` page, `A` review and restore (CMNDAT in place; ZIP by folder rename), `X` full backup, `Y` refresh |
+| Backups | `↑↓` move, `L/R` page, `A` inspect and restore (CMNDAT in place; ZIP by folder rename), `X` full backup, `Y` refresh |
 | Global editor | `ZL/ZR` tab, `+` save, `−` ZIP backup, `B` back |
 
 - **Unsaved changes**: the header shows `• N unsaved change(s)` and changed
@@ -92,7 +92,7 @@ The left stick works like the D-pad.
   be disabled in Settings). The change indicator, `B`, the confirmation and
   the save all use the same byte comparison; if the edited data is back to the
   original, `+` writes nothing.
-- **Progress**: save, backup, review and restore show the current step and
+- **Progress**: save, backup, inspect and restore show the current step and
   return to the result screen when done.
 - **Touch**: tap a row to select it; tap again or double-tap to act as `A`
   (Backups only on double-tap). Swipe scrolls lists and text.
