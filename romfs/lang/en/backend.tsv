@@ -1,0 +1,364 @@
+# PokoEdit English translations: backend messages (save, backup, zip, photo).
+#
+# Format: one "<spanish><TAB><english>" pair per line, UTF-8, LF.
+#   * The Spanish column is the exact literal used in tr()/trf() in src/.
+#   * '#' starts a comment line; blank lines are ignored.
+#   * Escapes in both columns: \n newline, \t tab, \\ backslash.
+#   * Placeholders {0}, {1}... must be the same set in both columns (they may
+#     be reordered). {{ and }} are literal braces.
+# tools/check_i18n.py lists missing and unused keys and placeholder mismatches.
+ (copia verificada en {0})	 (verified copy in {0})
+ ({0})	 ({0})
+ y {0}	 and {0}
+, backup verificado {0}	, verified backup {0}
+, carpeta {0}	, folder {0}
+, ilegible	, unreadable
+. Copia previa verificada: {0}	. Verified previous copy: {0}
+. El save no se ha tocado; la carpeta temporal {0} se conserva (puedes borrarla)	. The save has not been touched; the temporary folder {0} is kept (you can delete it)
+. No borres ninguna: alguna puede ser la única copia buena. Después vuelve a abrir SCSHDAT.BIN	. Do not delete any of them: one may be the only good copy. Then open SCSHDAT.BIN again
+: {0}	: {0}
+Aprende Golpe Roca primero	Learn Rock Smash first
+Aprende Pistola Agua primero	Learn Water Gun first
+Aprende Surf primero	Learn Surf first
+CMNDAT.BIN actual: {0} ({1}); para reemplazarlo hay que confirmarlo con X	current CMNDAT.BIN: {0} ({1}); confirm with X to replace it
+CMNDAT.BIN ausente y .old inválido: {0}	CMNDAT.BIN missing and .old invalid: {0}
+CMNDAT.BIN ausente y .old no descomprime: {0}	CMNDAT.BIN missing and .old does not decompress: {0}
+CRC incorrecto en {0}	bad CRC in {0}
+Esta Photo Op tiene datos de foto no compatibles.	This Photo Op has unsupported photo data.
+G00/CMNDAT.BIN ({0})	G00/CMNDAT.BIN ({0})
+G00/CMNDAT.BIN no está verificado	G00/CMNDAT.BIN is not verified
+G00/CMNDAT.BIN no existe	G00/CMNDAT.BIN does not exist
+S00/ (falta)	S00/ (missing)
+SCSHDAT.BIN cambió durante la copia de seguridad; no se toca el save	SCSHDAT.BIN changed during the backup; the save is left untouched
+SCSHDAT.BIN cambió durante la operación; se dejó el guardado actual	SCSHDAT.BIN changed during the operation; the current save was kept
+SCSHDAT.BIN cambió en la SD desde que lo abriste	SCSHDAT.BIN changed on the SD card since you opened it
+SCSHDAT.BIN cambió en la SD desde que lo abriste; vuelve a cargarlo	SCSHDAT.BIN changed on the SD card since you opened it; load it again
+SCSHDAT.BIN cambió en la SD desde que se guardó; no se deshace el último guardado	SCSHDAT.BIN changed on the SD card since it was saved; the last save is not undone
+SCSHDAT.BIN demasiado pequeño	SCSHDAT.BIN too small
+SCSHDAT.BIN no existe en {0}	SCSHDAT.BIN does not exist in {0}
+SCSHDAT.BIN no existe en {0}; no se crea uno desde aquí. Revísalo desde el PC	SCSHDAT.BIN does not exist in {0}; it is not created from here. Check it on the PC
+SCSHDAT.BIN no existe en {0}; no se deshace el último guardado. El fichero anterior está en {1}	SCSHDAT.BIN does not exist in {0}; the last save is not undone. The previous file is in {1}
+Selecciona una Photo Op.	Select a Photo Op.
+ZIP cifrado no soportado ({0})	Encrypted ZIP not supported ({0})
+ZIP demasiado grande (ZIP64 no soportado)	ZIP too large (ZIP64 not supported)
+ZIP demasiado pequeño	ZIP too small
+ZIP multidisco no soportado	Multi-disk ZIP not supported
+ZIP multidisco no soportado ({0})	Multi-disk ZIP not supported ({0})
+ZIP parcial o sin inventario completo: tras el cambio, la carpeta del save solo tendrá lo que trae el ZIP y puede faltar alguna zona. Lo anterior queda entero en la carpeta -old; comprueba en Pokopia que están todas las zonas antes de borrarla	Partial ZIP or no full inventory: after the swap the save folder will only hold what the ZIP brings and a zone may be missing. The previous contents stay whole in the -old folder; check in Pokopia that every zone is there before deleting it
+ZIP sin manifiesto de PokoEdit	ZIP without a PokoEdit manifest
+ZIP vacío (0 bytes; backup interrumpido)	Empty ZIP (0 bytes; interrupted backup)
+ZIP64 no soportado	ZIP64 not supported
+antes se guarda una copia verificada del CMNDAT.BIN actual en la carpeta de backups	a verified copy of the current CMNDAT.BIN is saved first in the backup folder
+aprende primero el movimiento	learn the move first
+backup marcado como parcial	backup marked as partial
+backup verificado en {0} pero no se pudo publicar: {1}	backup verified at {0} but it could not be published: {1}
+backup verificado pero no se pudo publicar {0}: {1}	backup verified but {0} could not be published: {1}
+cabecera del manifiesto desconocida	unknown manifest header
+cabecera local fuera del fichero para {0}	local header outside the file for {0}
+cabecera local inválida para {0}	invalid local header for {0}
+cabecera local no coincide con el directorio en {0}	the local header does not match the directory in {0}
+campo repetido en el manifiesto: {0}	repeated field in the manifest: {0}
+carpeta de save o de backups vacía	empty save or backup folder
+cierre incompleto del save	the save was not fully closed
+contenido distinto	different contents
+copias .old	.old copies
+datos deflate truncados en {0}	truncated deflate data in {0}
+datos fuera de su sitio para {0} (pisarían la entrada siguiente)	data out of place for {0} (it would overwrite the next entry)
+datos sobrantes tras deflate en {0}	trailing data after deflate in {0}
+dañado	damaged
+deflate falló	deflate failed
+demasiadas entradas para ZIP clásico	too many entries for a classic ZIP
+demasiado pequeño	too small
+desbloquea Buceo primero	unlock Dive first
+descriptor de datos (bit 3) no soportado en {0}	data descriptor (bit 3) not supported in {0}
+descriptor de datos (bit 3) no soportado en {0}; vuelve a crear el ZIP sin streaming	data descriptor (bit 3) not supported in {0}; recreate the ZIP without streaming
+directorio central corrupto	corrupt central directory
+directorio central demasiado grande	central directory too large
+directorio central fuera del límite ZIP	central directory outside the ZIP limit
+directorio con datos en el ZIP: {0}	directory with data in the ZIP: {0}
+el CMNDAT escrito no coincide con el backup; {0}	the written CMNDAT does not match the backup; {0}
+el CMNDAT.BIN actual no se puede identificar ({0}: {1}); confirma con X que quieres reemplazarlo. No se ha tocado nada	the current CMNDAT.BIN cannot be identified ({0}: {1}); confirm with X that you want to replace it. Nothing has been touched
+el CMNDAT.BIN cambió durante la restauración y no se pudo devolver: {0}	CMNDAT.BIN changed during the restore and it could not be put back: {0}
+el CMNDAT.BIN cambió durante la restauración; se dejó el que había	CMNDAT.BIN changed during the restore; the existing one was kept
+el CMNDAT.BIN del ZIP no es válido ({0}); no se toca nada	the CMNDAT.BIN in the ZIP is not valid ({0}); nothing is touched
+el CMNDAT.BIN del save cambió desde la confirmación; vuelve a revisar la restauración. No se ha tocado nada	the save's CMNDAT.BIN changed since the confirmation; review the restore again. Nothing has been touched
+el SCSHDAT serializado es demasiado pequeño	the serialized SCSHDAT is too small
+el SCSHDAT serializado tiene una cabecera incorrecta	the serialized SCSHDAT has a bad header
+el SCSHDAT serializado tiene una longitud incorrecta	the serialized SCSHDAT has a bad length
+el ZIP descomprimido ocuparía {0} B (límite {1} B)	the uncompressed ZIP would take {0} B (limit {1} B)
+el ZIP está dentro de la carpeta del save; muévelo a la carpeta de backups	the ZIP is inside the save folder; move it to the backup folder
+el ZIP no contiene G00/CMNDAT.BIN; no se toca nada	the ZIP does not contain G00/CMNDAT.BIN; nothing is touched
+el ZIP no contiene S00 (no parece un backup de save); no se toca nada	the ZIP does not contain S00 (it does not look like a save backup); nothing is touched
+el ZIP no es válido: {0}	the ZIP is not valid: {0}
+el ZIP superaría 4 GiB (ZIP64 no soportado)	the ZIP would exceed 4 GiB (ZIP64 not supported)
+el ZIP ya existe	the ZIP already exists
+el backup cambió o ya no es válido desde la confirmación{0}; no se ha tocado nada	the backup changed or is no longer valid since the confirmation{0}; nothing has been touched
+el backup es de otra versión del save ({0}) que la partida actual ({1}); confirma el cambio de versión. No se ha tocado nada	the backup is from a different save version ({0}) than the current game ({1}); confirm the version change. Nothing has been touched
+el backup no es un CMNDAT válido ({0}); no se toca nada	the backup is not a valid CMNDAT ({0}); nothing is touched
+el backup no se pudo verificar	the backup could not be verified
+el backup no se pudo verificar: {0}	the backup could not be verified: {0}
+el backup o el save cambiaron desde la confirmación; vuelve a revisar la restauración. No se ha tocado nada	the backup or the save changed since the confirmation; review the restore again. Nothing has been touched
+el directorio central no termina en el EOCD	the central directory does not end at the EOCD
+el fichero cambió de tamaño durante el backup: {0}	the file changed size during the backup: {0}
+el fichero cambió durante el backup: {0}	the file changed during the backup: {0}
+el fichero creció durante el backup: {0}	the file grew during the backup: {0}
+el fichero escrito no coincide y {0}	the written file does not match and {0}
+el fichero escrito no coincide; se restauró el original	the written file does not match; the original was restored
+el fichero ya existe	the file already exists
+el manifiesto no coincide con el contenido del ZIP; no se toca nada	the manifest does not match the ZIP contents; nothing is touched
+el manifiesto ocuparía {0} B (límite {1} B)	the manifest would take {0} B (limit {1} B)
+el nombre actual no es válido; repáralo antes con PokoHex	the current name is not valid; fix it first with PokoHex
+el nombre no cabe en 24 bytes UTF-8	the name does not fit in 24 UTF-8 bytes
+el nombre no puede estar vacío	the name cannot be empty
+el nombre tiene caracteres de control o UTF-8 inválido	the name has control characters or invalid UTF-8
+el original (verificado) está en {0}: renómbralo a CMNDAT.BIN desde el PC	the original (verified) is in {0}: rename it to CMNDAT.BIN on the PC
+el original se movió a {0} pero no se pudo confirmar; revisa esa ruta	the original was moved to {0} but it could not be confirmed; check that path
+el original sigue en su sitio (verificado)	the original is still in place (verified)
+el payload de SCSHDAT no se pudo descomprimir entero	the SCSHDAT payload could not be fully decompressed
+el payload serializado no coincide con el original	the serialized payload does not match the original
+el save cambió desde la confirmación ({0}); no se ha cambiado nada. Vuelve a revisar la restauración{1}	the save changed since the confirmation ({0}); nothing has been changed. Review the restore again{1}
+el save cambió durante el guardado y {0}	the save changed while saving and {0}
+el save cambió durante el guardado; se restauró el original	the save changed while saving; the original was restored
+el save cambió durante la operación y {0}	the save changed during the operation and {0}
+el save cambió en la SD desde que lo abriste; vuelve a cargarlo	the save changed on the SD card since you opened it; load it again
+el save cambió mientras se hacía el backup ({0}); no se ha publicado. Cierra el juego y el FTP/MTP y vuelve a intentarlo	the save changed while the backup was being made ({0}); it has not been published. Close the game and the FTP/MTP and try again
+el save cambió y no se pudo restaurar; original en {0}, backup en {1}	the save changed and it could not be restored; original in {0}, backup in {1}
+el save es demasiado pequeño	the save is too small
+el save no tiene carpeta G00; restaura un ZIP completo	the save has no G00 folder; restore a full ZIP
+el save ya coincide con el backup: no hay nada que restaurar	the save already matches the backup: there is nothing to restore
+el save ya coincide con el backup: no se ha escrito nada	the save already matches the backup: nothing was written
+el temporal no coincide con el backup validado; no se toca el save	the temporary file does not match the validated backup; the save is left untouched
+el temporal no coincide con lo verificado; no se reemplaza SCSHDAT.BIN	the temporary file does not match what was verified; SCSHDAT.BIN is not replaced
+el temporal no coincide con lo verificado; no se reemplaza el save	the temporary file does not match what was verified; the save is not replaced
+el último guardado dejó SCSHDAT.BIN en un estado desconocido; no se guarda ni se edita hasta arreglarlo desde el PC o volver a abrir el fichero	the last save left SCSHDAT.BIN in an unknown state; nothing is saved or edited until it is fixed on the PC or the file is opened again
+elige un color compatible	choose a compatible color
+elige un estampado compatible	choose a compatible pattern
+elige un movimiento aprendido del anillo o deja el hueco vacío	choose a learned move from the ring or leave the slot empty
+elige un movimiento con bonificación de comida	choose a move with a food bonus
+elige un movimiento de la lista	choose a move from the list
+elige una reacción aprendida o deja el hueco vacío	choose a learned reaction or leave the slot empty
+elige una reacción de la lista	choose a reaction from the list
+entrada central fuera del fichero	central entry outside the file
+entrada demasiado grande para leerla en memoria: {0}	entry too large to read into memory: {0}
+entrada demasiado grande: {0}	entry too large: {0}
+entrada duplicada en el ZIP: {0}	duplicate entry in the ZIP: {0}
+entrada duplicada en el ZIP: {0}; no se toca nada	duplicate entry in the ZIP: {0}; nothing is touched
+entrada extra duplicada o inválida: {0}	duplicate or invalid extra entry: {0}
+entrada no soportada (enlace o especial) en el save: {0}	unsupported entry (link or special) in the save: {0}
+entradas solapadas o fuera de sitio en el ZIP	overlapping or misplaced entries in the ZIP
+error de lectura	read error
+error leyendo la carpeta {0}	error reading the folder {0}
+error leyendo {0}	error reading {0}
+escritura fallida en el ZIP: {0}	write failed in the ZIP: {0}
+escritura fallida en {0}: {1}	write failed in {0}: {1}
+escritura incompleta en {0}: {1}	incomplete write in {0}: {1}
+ese objeto no se cocina	that item is not cooked
+espacio libre insuficiente: hacen falta {0} B y quedan {1} B. No se ha tocado nada	not enough free space: {0} B needed and {1} B left. Nothing has been touched
+estado de SCSHDAT.BIN sin confirmar: {0}. Comprueba desde el PC estas rutas: principal {1}, apartado {2}, temporal {3}	unconfirmed SCSHDAT.BIN state: {0}. Check these paths on the PC: main {1}, set aside {2}, temporary {3}
+este objeto no se puede pintar	this item cannot be painted
+falta G00/CMNDAT.BIN	G00/CMNDAT.BIN is missing
+falta el historial de Photo Ops	the Photo Ops history is missing
+falta la carpeta S00	the S00 folder is missing
+fichero demasiado grande: {0}	file too large: {0}
+fichero vacío: {0}	empty file: {0}
+había un CMNDAT.BIN.old de otra operación: archivado en {0}	there was a CMNDAT.BIN.old from another operation: archived in {0}
+hay un .old válido pero no se pudo restaurar: {0}	there is a valid .old but it could not be restored: {0}
+hay un CMNDAT.BIN.old que no se puede leer ({0}); no se toca el save. Revísalo desde el PC	there is a CMNDAT.BIN.old that cannot be read ({0}); the save is left untouched. Check it on the PC
+hay un SCSHDAT.BIN.old que no es una copia de este programa; no se deshace el último guardado. Revísalo desde el PC	there is an SCSHDAT.BIN.old that is not a copy made by this program; the last save is not undone. Check it on the PC
+hay un SCSHDAT.BIN.old que no es una copia de este programa; no se toca SCSHDAT.BIN. Revísalo desde el PC	there is an SCSHDAT.BIN.old that is not a copy made by this program; SCSHDAT.BIN is left untouched. Check it on the PC
+hay un SCSHDAT.BIN.old que no se puede leer ({0}); no se deshace el último guardado. Revísalo desde el PC	there is an SCSHDAT.BIN.old that cannot be read ({0}); the last save is not undone. Check it on the PC
+hay un SCSHDAT.BIN.old que no se puede leer ({0}); no se toca SCSHDAT.BIN. Revísalo desde el PC	there is an SCSHDAT.BIN.old that cannot be read ({0}); SCSHDAT.BIN is left untouched. Check it on the PC
+hay un {0} pendiente; no se toca el save	there is a pending {0}; the save is left untouched
+hay un {0} que no es un fichero normal; no se deshace el último guardado. Revísalo desde el PC	there is a {0} that is not a regular file; the last save is not undone. Check it on the PC
+hay un {0} que no es un fichero normal; no se toca SCSHDAT.BIN. Revísalo desde el PC	there is a {0} that is not a regular file; SCSHDAT.BIN is left untouched. Check it on the PC
+hay un {0} que no es un fichero normal; no se toca el save. Revísalo desde el PC	there is a {0} that is not a regular file; the save is left untouched. Check it on the PC
+hay un {0}.old pendiente de una operación interrumpida; ábrelo en el editor (si falta el principal se recupera) o revísalo desde el PC antes de restaurar	there is a {0}.old pending from an interrupted operation; open it in the editor (the main file is recovered if it is missing) or check it on the PC before restoring
+hay una restauración de PokoEdit 0.4/0.5 sin terminar ({0}); termínala con esa versión o revisa el save desde el PC antes de hacer un backup completo	there is an unfinished PokoEdit 0.4/0.5 restore ({0}); finish it with that version or check the save on the PC before making a full backup
+hay una restauración de PokoEdit 0.4/0.5 sin terminar ({0}{1}). PokoEdit 0.6 no la resuelve: termínala o deshazla con la versión anterior, o revisa el save y ese fichero desde el PC. No se ha tocado nada	there is an unfinished PokoEdit 0.4/0.5 restore ({0}{1}). PokoEdit 0.6 does not resolve it: finish it or undo it with the previous version, or check the save and that file on the PC. Nothing has been touched
+inflate falló en {0} (datos corruptos)	inflate failed in {0} (corrupt data)
+inflate sin progreso en {0}	inflate made no progress in {0}
+interrumpido (simulado) en {0}	interrupted (simulated) at {0}
+journal demasiado grande	journal too large
+la amistad no puede superar {0}	friendship cannot exceed {0}
+la asignación de fotos no es compatible	the photo allocation is not compatible
+la carpeta de backups no puede estar dentro del save (ni al revés)	the backup folder cannot be inside the save (or the other way round)
+la carpeta de destino no existe: {0}	the destination folder does not exist: {0}
+la carpeta del save está vacía	the save folder is empty
+la carpeta del save no existe: {0}	the save folder does not exist: {0}
+la carpeta no tiene S00: tras restaurar seguirá en modo recuperación (no se podrá editar)	the folder has no S00: after restoring it will stay in recovery mode (it cannot be edited)
+la carpeta se sustituyó, pero su integridad NO está confirmada ({0}). El save anterior sigue en {1}: no lo borres	the folder was replaced, but its integrity is NOT confirmed ({0}). The previous save is still in {1}: do not delete it
+la copia en {0} no coincide con el SCSHDAT.BIN anterior	the copy in {0} does not match the previous SCSHDAT.BIN
+la copia extraída no coincide con el ZIP ({0}){1}	the extracted copy does not match the ZIP ({0}){1}
+la copia restaurada no coincide y {0}	the restored copy does not match and {0}
+la copia restaurada no coincide; se dejó el guardado actual	the restored copy does not match; the current save was kept
+la verificación falló y no se pudo restaurar; original en {0}, backup en {1}	verification failed and it could not be restored; original in {0}, backup in {1}
+la verificación interna falló; no se escribe nada	the internal verification failed; nothing is written
+lectura incompleta del save	incomplete read of the save
+lectura incompleta en {0}	incomplete read in {0}
+longitud comprimida inválida	invalid compressed length
+los bytes restaurados no coinciden	the restored bytes do not match
+línea de inventario inválida: {0}	invalid inventory line: {0}
+magia incorrecta (no es CMNDAT.BIN de Pokopia)	bad magic (not a Pokopia CMNDAT.BIN)
+magia incorrecta (no es SCSHDAT.BIN de Pokopia)	bad magic (not a Pokopia SCSHDAT.BIN)
+manifiesto de otro formato: no se usa su inventario	manifest in another format: its inventory is not used
+manifiesto vacío	empty manifest
+memoria insuficiente al deshacer el guardado: SCSHDAT.BIN anterior ya está restaurado y verificado; vuelve a abrirlo	not enough memory to undo the save: the previous SCSHDAT.BIN is already restored and verified; open it again
+memoria insuficiente durante el guardado y el estado de SCSHDAT.BIN no está confirmado. Comprueba {0}, {1}{2} desde el PC o vuelve a abrir SCSHDAT.BIN	not enough memory while saving and the SCSHDAT.BIN state is not confirmed. Check {0}, {1}{2} on the PC or open SCSHDAT.BIN again
+memoria insuficiente durante el guardado y no se pudo releer SCSHDAT.BIN; revísalo desde el PC	not enough memory while saving and SCSHDAT.BIN could not be read back; check it on the PC
+memoria insuficiente durante la operación y el estado de SCSHDAT.BIN no está confirmado. Comprueba {0}, {1} y {2} desde el PC o vuelve a abrir SCSHDAT.BIN	not enough memory during the operation and the SCSHDAT.BIN state is not confirmed. Check {0}, {1} and {2} on the PC or open SCSHDAT.BIN again
+memoria insuficiente para cargar SCSHDAT.BIN; vuelve a intentarlo	not enough memory to load SCSHDAT.BIN; try again
+memoria insuficiente para comprimir SCSHDAT.BIN; no se escribe nada	not enough memory to compress SCSHDAT.BIN; nothing is written
+memoria insuficiente para deshacer el guardado; no se ha modificado nada	not enough memory to undo the save; nothing has been modified
+memoria insuficiente para guardar SCSHDAT.BIN; no se ha modificado nada	not enough memory to save SCSHDAT.BIN; nothing has been modified
+método de compresión {0} no soportado en {1}	compression method {0} not supported in {1}
+no es un CMNDAT.BIN de Pokopia (magia incorrecta)	not a Pokopia CMNDAT.BIN (bad magic)
+no está en el ZIP: {0}	not in the ZIP: {0}
+no existe {0}	{0} does not exist
+no había CMNDAT.BIN antes de restaurar	there was no CMNDAT.BIN before restoring
+no hay SCSHDAT cargado	no SCSHDAT loaded
+no hay copia verificada de SCSHDAT.BIN en memoria; vuelve a cargarlo	there is no verified copy of SCSHDAT.BIN in memory; load it again
+no hay save cargado	no save loaded
+no hay sitio para más recetas en el orden aprendido	there is no room for more recipes in the learned order
+no hay un guardado anterior que deshacer: la operación ya se confirmó o el fichero se volvió a abrir	there is no previous save to undo: the operation was already confirmed or the file was reopened
+no se encontró el fin del directorio del ZIP	the end of the ZIP directory was not found
+no se encuentra la copia verificada del guardado anterior ({0}){1}; no se toca SCSHDAT.BIN. Restáurala desde el PC	the verified copy of the previous save cannot be found ({0}){1}; SCSHDAT.BIN is left untouched. Restore it on the PC
+no se pudo apartar CMNDAT.BIN ({0}) y {1}	CMNDAT.BIN could not be set aside ({0}) and {1}
+no se pudo apartar CMNDAT.BIN ({0}); no se toca el save	CMNDAT.BIN could not be set aside ({0}); the save is left untouched
+no se pudo apartar SCSHDAT.BIN ({0}); no se deshace el último guardado	SCSHDAT.BIN could not be set aside ({0}); the last save is not undone
+no se pudo apartar SCSHDAT.BIN ({0}); no se toca el save	SCSHDAT.BIN could not be set aside ({0}); the save is left untouched
+no se pudo archivar el CMNDAT.BIN.old previo ({0}); no se toca el save	the previous CMNDAT.BIN.old could not be archived ({0}); the save is left untouched
+no se pudo borrar {0} ({1}): bórralo desde el PC; el próximo guardado lo archivará	{0} could not be deleted ({1}): delete it on the PC; the next save will archive it
+no se pudo borrar {0} ({1}): limpieza pendiente; el próximo guardado lo archivará	{0} could not be deleted ({1}): cleanup pending; the next save will archive it
+no se pudo borrar {0}, que contiene el guardado que se deshizo; bórralo desde el PC	{0} could not be deleted, and it holds the save that was undone; delete it on the PC
+no se pudo borrar {0}: limpieza pendiente; el próximo guardado lo retirará (copia verificada en {1})	{0} could not be deleted: cleanup pending; the next save will retire it (verified copy in {1})
+no se pudo cerrar el ZIP	the ZIP could not be closed
+no se pudo cerrar {0}: {1}	{0} could not be closed: {1}
+no se pudo colocar el CMNDAT restaurado ({0}); {1}	the restored CMNDAT could not be placed ({0}); {1}
+no se pudo completar la cabecera de {0}	the header of {0} could not be completed
+no se pudo comprimir SCSHDAT	SCSHDAT could not be compressed
+no se pudo comprimir el save	the save could not be compressed
+no se pudo comprobar el save tras el backup ({0})	the save could not be checked after the backup ({0})
+no se pudo comprobar la copia extraída ({0}){1}	the extracted copy could not be checked ({0}){1}
+no se pudo confirmar el .old y {0}	the .old could not be confirmed and {0}
+no se pudo confirmar el .old; se dejó el guardado actual	the .old could not be confirmed; the current save was kept
+no se pudo confirmar el .old; se restauró el original	the .old could not be confirmed; the original was restored
+no se pudo confirmar la retirada del .old anterior; no se deshace el último guardado	the removal of the previous .old could not be confirmed; the last save is not undone
+no se pudo confirmar la retirada del .old anterior; no se toca SCSHDAT.BIN	the removal of the previous .old could not be confirmed; SCSHDAT.BIN is left untouched
+no se pudo confirmar {0}	{0} could not be confirmed
+no se pudo consultar {0}	{0} could not be checked
+no se pudo consultar {0}: {1}	{0} could not be checked: {1}
+no se pudo copiar el CMNDAT.BIN actual a los backups ({0}); no se toca el save	the current CMNDAT.BIN could not be copied to the backups ({0}); the save is left untouched
+no se pudo crear la carpeta de {0}	the folder for {0} could not be created
+no se pudo crear la carpeta temporal {0}: {1}; no se ha tocado nada	the temporary folder {0} could not be created: {1}; nothing has been touched
+no se pudo crear un backup único	a unique backup could not be created
+no se pudo crear {0}	{0} could not be created
+no se pudo crear {0}: {1}{2}	{0} could not be created: {1}{2}
+no se pudo elegir un nombre de backup libre	a free backup name could not be chosen
+no se pudo elegir un nombre libre para {0}	a free name for {0} could not be chosen
+no se pudo elegir un nombre para la carpeta temporal; no se ha tocado nada	a name for the temporary folder could not be chosen; nothing has been touched
+no se pudo escribir {0}: {1}	{0} could not be written: {1}
+no se pudo extraer el ZIP ({0}){1}	the ZIP could not be extracted ({0}){1}
+no se pudo iniciar deflate	deflate could not start
+no se pudo iniciar inflate	inflate could not start
+no se pudo leer G00/CMNDAT.BIN del ZIP: {0}	G00/CMNDAT.BIN could not be read from the ZIP: {0}
+no se pudo leer el directorio central	the central directory could not be read
+no se pudo leer el final del ZIP	the end of the ZIP could not be read
+no se pudo leer el save actual ({0}): se aparta entero igualmente, sin leerlo	the current save could not be read ({0}): it is set aside whole anyway, without reading it
+no se pudo poner la copia restaurada en {0} ({1}) ni devolver el original. Ahora NO hay save en {2}: el original está en {3} y la copia restaurada en {4}. Renombra una de las dos a {5} desde el PC	the restored copy could not be placed in {0} ({1}) and the original could not be put back. There is NO save in {2} now: the original is in {3} and the restored copy in {4}. Rename one of the two to {5} on the PC
+no se pudo poner la copia restaurada en {0} ({1}); se devolvió el save original a su sitio. La carpeta temporal {2} se conserva (puedes borrarla)	the restored copy could not be placed in {0} ({1}); the original save was put back in place. The temporary folder {2} is kept (you can delete it)
+no se pudo reemplazar CMNDAT.BIN; se restauró el original	CMNDAT.BIN could not be replaced; the original was restored
+no se pudo reemplazar SCSHDAT.BIN ({0})	SCSHDAT.BIN could not be replaced ({0})
+no se pudo reemplazar ni restaurar; original en {0}, backup en {1}	it could not be replaced or restored; original in {0}, backup in {1}
+no se pudo releer el temporal: {0}	the temporary file could not be read back: {0}
+no se pudo renombrar de vuelta ({0})	it could not be renamed back ({0})
+no se pudo renombrar el save actual a {0} ({1}){2}	the current save could not be renamed to {0} ({1}){2}
+no se pudo retirar ({0}) y 	it could not be removed ({0}) and 
+no se pudo retirar el .old anterior ({0}); no se deshace el último guardado	the previous .old could not be removed ({0}); the last save is not undone
+no se pudo retirar el .old anterior ({0}); no se toca SCSHDAT.BIN	the previous .old could not be removed ({0}); SCSHDAT.BIN is left untouched
+no se pudo retirar el .old anterior{0}; no se toca el save	the previous .old could not be removed{0}; the save is left untouched
+no se pudo sincronizar {0}: {1}	{0} could not be synced: {1}
+no se pudo verificar dónde quedó el original	where the original ended up could not be verified
+no se pudo verificar el backup: {0}	the backup could not be verified: {0}
+no se pudo verificar {0}: {1}	{0} could not be verified: {1}
+no se puede abrir la carpeta {0}	cannot open the folder {0}
+no se puede abrir {0}: {1}	cannot open {0}: {1}
+no se puede abrir: {0}	cannot open: {0}
+no se puede consultar {0}: {1}	cannot check {0}: {1}
+no se puede crear {0}: {1}	cannot create {0}: {1}
+no se puede escribir {0}: {1}	cannot write {0}: {1}
+no se puede leer	cannot read
+no se puede leer SCSHDAT.BIN actual: {0}	cannot read the current SCSHDAT.BIN: {0}
+no se puede leer el CMNDAT.BIN actual ({0}): no se puede guardar una copia previa. Restaura un ZIP completo o revísalo desde el PC	cannot read the current CMNDAT.BIN ({0}): a previous copy cannot be saved. Restore a full ZIP or check it on the PC
+no se puede leer el save actual: {0}	cannot read the current save: {0}
+no se puede leer la carpeta del save: {0}	cannot read the save folder: {0}
+no se puede leer {0}	cannot read {0}
+no se puede medir el ZIP	cannot measure the ZIP
+no se puede medir el save	cannot measure the save
+no se puede posicionar el directorio central	cannot seek in the central directory
+no se puede posicionar en el ZIP	cannot seek in the ZIP
+no se puede posicionar en {0}	cannot seek in {0}
+no se puede restaurar un ZIP sobre {0} (hace falta una carpeta con nombre)	a ZIP cannot be restored over {0} (a named folder is required)
+nombre demasiado largo en el ZIP: {0}	name too long in the ZIP: {0}
+nombre local fuera del fichero para {0}	local name outside the file for {0}
+nombre local ilegible en {0}	unreadable local name in {0}
+nombre local no coincide en {0}	local name does not match in {0}
+original {0}, apartado {1}, temporal {2}	original {0}, set aside {1}, temporary {2}
+original {0}, apartado {1}, temporal {2}, backup verificado {3}	original {0}, set aside {1}, temporary {2}, verified backup {3}
+recuento de entradas del ZIP incoherente	inconsistent ZIP entry count
+ruta insegura en el ZIP: {0}	unsafe path in the ZIP: {0}
+ruta insegura en el ZIP: {0}; no se toca nada	unsafe path in the ZIP: {0}; nothing is touched
+save demasiado pequeño	save too small
+se devolvió el original (verificado)	the original was put back (verified)
+se restauró SCSHDAT.BIN anterior, pero no se pudo recargar en memoria ({0}); vuelve a abrirlo	the previous SCSHDAT.BIN was restored, but it could not be reloaded into memory ({0}); open it again
+sin memoria para la entrada {0}	not enough memory for the entry {0}
+solo disponible en saves 2.0.1 y 3.0.0	only available in 2.0.1 and 3.0.0 saves
+solo se reemplaza G00/CMNDAT.BIN; el resto del save no cambia	only G00/CMNDAT.BIN is replaced; the rest of the save does not change
+tamaño de save inválido	invalid save size
+tamaño del directorio central incorrecto	wrong central directory size
+tamaño incorrecto en {0}	wrong size in {0}
+tamaño inesperado de {0}	unexpected size of {0}
+tamaños STORE incoherentes en {0}	inconsistent STORE sizes in {0}
+también se apartan (no son G00/B00/S00): {0}	also set aside (not G00/B00/S00): {0}
+tipo de payload no soportado	unsupported payload kind
+una referencia de foto apunta fuera del búfer	a photo reference points outside the buffer
+valor fuera de rango	value out of range
+versión de SCSHDAT no soportada	unsupported SCSHDAT version
+versión de save {0} no soportada	save version {0} not supported
+versión desconocida	unknown version
+válido	valid
+zlib no pudo descomprimir el save	zlib could not decompress the save
+zlib no pudo inicializarse	zlib could not be initialized
+{0} (CMNDAT.BIN existe; no se toca, y el .old se conserva)	{0} (CMNDAT.BIN exists; it is left untouched and the .old is kept)
+{0} (borrado)	{0} (deleted)
+{0} (cambiado)	{0} (changed)
+{0} (nuevo)	{0} (new)
+{0} entrada(s) .tmp/.old del ZIP no se extraen	{0} .tmp/.old entry(ies) in the ZIP are not extracted
+{0} entrada(s) fuera de G00/B00/S00 no se extraen	{0} entry(ies) outside G00/B00/S00 are not extracted
+{0} es demasiado grande	{0} is too large
+{0} existe y no es un fichero normal; no se deshace el último guardado	{0} exists and is not a regular file; the last save is not undone
+{0} existe y no es un fichero normal; no se toca SCSHDAT.BIN. Revísalo desde el PC	{0} exists and is not a regular file; SCSHDAT.BIN is left untouched. Check it on the PC
+{0} no es un fichero normal	{0} is not a regular file
+{0} no es un fichero normal; no se deshace el último guardado	{0} is not a regular file; the last save is not undone
+{0} no es un fichero normal; no se toca SCSHDAT.BIN	{0} is not a regular file; SCSHDAT.BIN is left untouched
+{0} no es una carpeta normal	{0} is not a regular folder
+{0} no es una carpeta normal en {1}	{0} is not a regular folder in {1}
+{0} sigue en la SD: limpieza pendiente	{0} is still on the SD card: cleanup pending
+{0} y {1}	{0} and {1}
+{0}/ (falta)	{0}/ (missing)
+{0}; además no se pudo releer SCSHDAT.BIN: no se guarda nada hasta revisarlo desde el PC	{0}; also SCSHDAT.BIN could not be read back: nothing is saved until it is checked on the PC
+{0}; no se deshace el último guardado	{0}; the last save is not undone
+{0}; no se toca SCSHDAT.BIN	{0}; SCSHDAT.BIN is left untouched
+{0}; no se toca SCSHDAT.BIN (backup en {1})	{0}; SCSHDAT.BIN is left untouched (backup in {1})
+{0}; no se toca el save	{0}; the save is left untouched
+{0}; no se toca el save (backup en {1})	{0}; the save is left untouched (backup in {1})
+{0}; se dejó el guardado actual	{0}; the current save was kept
+{0}; se restauró el original	{0}; the original was restored
+{0}; {1}. Edición bloqueada (modo recuperación)	{0}; {1}. Editing blocked (recovery mode)
+{0}{1}	{0}{1}
+ y {0} más	 and {0} more
+desconocida	unknown
+la segunda tabla de fotos no es compatible	the second photo table is not supported
+memoria insuficiente para preparar el reinicio; no se ha cambiado nada	not enough memory to prepare the reset; nothing was changed
+SCSHDAT.BIN se restauró en disco, pero la pareja sigue pendiente de reabrir; cierra y vuelve a abrir el save completo, no solo las fotos	SCSHDAT.BIN was restored on disk, but the pair still needs a full reopen; close and reopen the whole save, not only the photos
+memoria insuficiente para preparar el reinicio	not enough memory to prepare the reset
+la copia verificada cambió entre la comprobación y la lectura	the verified copy changed between the check and the read

@@ -1,0 +1,12 @@
+# PokoEdit English translations: core UI (settings menu).
+#
+# Format: one "<spanish><TAB><english>" pair per line, UTF-8, LF.
+#   * The Spanish column is the exact literal used in tr()/trf() in src/.
+#   * '#' starts a comment line; blank lines are ignored.
+#   * Escapes in both columns: \n newline, \t tab, \\ backslash.
+#   * Placeholders {0}, {1}... must be the same set in both columns (they may
+#     be reordered). {{ and }} are literal braces.
+# tools/check_i18n.py lists missing and unused keys and placeholder mismatches.
+Idioma / Language	Language
+Idioma cambiado a {0}	Language changed to {0}
+Idioma cambiado, pero los datos del juego no se recargaron	Language changed, but the game data could not be reloaded

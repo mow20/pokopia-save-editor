@@ -1,0 +1,175 @@
+# PokoEdit English translations: shared UI pieces (dialogs, pickers, hints).
+# Empty for now: strings are added here as ui_state/main wrappers get added.
+# Same format as core.tsv: "<spanish><TAB><english>", UTF-8, LF.
+Monedas: {0} → {1}	Coins: {0} → {1}
+Monedas: sin cambios	Coins: unchanged
+Ranura {0}: {1} → {2}	Slot {0}: {1} → {2}
+Barra {0}: {1} → {2}	Bar {0}: {1} → {2}
+Nombre: «{0}» → «{1}»	Name: «{0}» → «{1}»
+Nombre: sin cambios	Name: unchanged
+Inventario: sin cambios	Inventory: unchanged
+Colección: {0} objeto(s) se marcan como obtenidos	Collection: {0} item(s) marked as obtained
+Los valores editados vuelven a ser los del save: nada que escribir	The edited values match the save again: nothing to write
+Otros datos internos del save cambiaron (se escribirán)	Other internal save data changed (it will be written)
+no se puede crear {0}	cannot create {0}
+error al escribir {0}	error writing {0}
+no se puede renombrar {0} (los ajustes anteriores siguen intactos)	cannot rename {0} (the previous settings are untouched)
+no se pudieron reemplazar los ajustes (se conservan los anteriores)	could not replace the settings (the previous ones are kept)
+No se pudo restaurar {0}:\n{1}	Could not restore {0}:\n{1}
+\nCopia previa del CMNDAT.BIN: {0}	\nPrevious copy of CMNDAT.BIN: {0}
+Restauración fallida	Restore failed
+Nada que restaurar: {0}.	Nothing to restore: {0}.
+El save ya coincide con {0}	The save already matches {0}
+Carpeta sustituida, integridad SIN confirmar ({0}).\n{1}	Folder replaced, integrity NOT confirmed ({0}).\n{1}
+\nEl save anterior está en:\n{0}\nNO borres esa carpeta: revisa el save desde el PC antes de usarlo.	\nThe previous save is in:\n{0}\nDo NOT delete that folder: check the save from the PC before using it.
+\nNo se pudo cargar el save restaurado: {0}\nEdición bloqueada (modo recuperación).	\nCould not load the restored save: {0}\nEditing locked (recovery mode).
+Restaurado SIN verificar: conserva la carpeta -old	Restored but NOT verified: keep the -old folder
+Restaurado {0}.	Restored {0}.
+\nEl save anterior está en:\n{0}\nNo se ha borrado nada.	\nThe previous save is in:\n{0}\nNothing has been deleted.
+ Cuando compruebes que Pokopia carga la partida, puedes borrar esa carpeta a mano.	 Once you check that Pokopia loads the game, you can delete that folder by hand.
+\nZIP parcial: la carpeta del save solo contiene lo que traía el ZIP y puede faltar alguna zona. Lo anterior está entero en:\n{0}\nComprueba en Pokopia que están todas tus zonas antes de borrar esa carpeta.	\nPartial ZIP: the save folder only contains what the ZIP carried and a zone may be missing. The previous state is intact in:\n{0}\nCheck in Pokopia that all your zones are there before deleting that folder.
+\nCopia del CMNDAT.BIN anterior: {0}	\nCopy of the previous CMNDAT.BIN: {0}
+\nAviso: {0}	\nNote: {0}
+Restaurado, pero en modo recuperación	Restored, but in recovery mode
+Backup restaurado y recargado	Backup restored and reloaded
+sí	yes
+no	no
+Habitante {0}: amistad {1} → {2}	Villager {0}: friendship {1} → {2}
+Habitante {0}: conversación del nombre: {1} → {2}	Villager {0}: name conversation: {1} → {2}
+Habitante {0}: otros datos internos cambian	Villager {0}: other internal data changes
+… y {0} habitantes más	… and {0} more villagers
+Movimiento {0}	Move {0}
+Reacción {0}	Reaction {0}
+Movimiento {0}: aprendido	Move {0}: learned
+Movimiento {0}: olvidado	Move {0}: forgotten
+Reacción {0}: aprendida	Reaction {0}: learned
+Reacción {0}: olvidada	Reaction {0}: forgotten
+Rueda de movimientos, hueco {0}: {1} → {2}	Move wheel, slot {0}: {1} → {2}
+Rueda de reacciones, hueco {0}: {1} → {2}	Reaction wheel, slot {0}: {1} → {2}
+Rueda de reacciones, hueco {0}: datos internos cambian	Reaction wheel, slot {0}: internal data changes
+Habilidades: otros datos internos cambian	Abilities: other internal data changes
+Flag {0} ({1}): {2} → {3}	Flag {0} ({1}): {2} → {3}
+Flags: otros bits cambian	Flags: other bits change
+registrado	registered
+visto	seen
+no visto	not seen
+construido	built
+descubierto	discovered
+no descubierto	not discovered
+aprendida	learned
+no aprendida	not learned
+conocido	known
+desconocido	unknown
+N.º {0}	No. {0}
+{0}: {1} → {2}	{0}: {1} → {2}
++{0} registrado	+{0} registered
++{0} registrados	+{0} registered
++{0} visto	+{0} seen
++{0} vistos	+{0} seen
++{0} construido	+{0} built
++{0} construidos	+{0} built
++{0} descubierto	+{0} discovered
++{0} descubiertos	+{0} discovered
++{0} receta aprendida	+{0} recipe learned
++{0} recetas aprendidas	+{0} recipes learned
++{0} plato conocido	+{0} dish known
++{0} platos conocidos	+{0} dishes known
+{0}: {1}	{0}: {1}
+{0}: otros datos internos cambian	{0}: other internal data changes
+Reto de foto «{0}»: {1} → {2}	Photo Op «{0}»: {1} → {2}
+completado	completed
+pendiente	pending
+Reto de foto «{0}»: datos internos cambian	Photo Op «{0}»: internal data changes
+desbloqueado	unlocked
+bloqueado	locked
+Filtro {0}: {1} → {2}	Filter {0}: {1} → {2}
+Marco {0}: {1} → {2}	Frame {0}: {1} → {2}
+Filtro {0}: datos internos cambian	Filter {0}: internal data changes
+Marco {0}: datos internos cambian	Frame {0}: internal data changes
+no se puede abrir {0}	cannot open {0}
+lectura incompleta de {0}	incomplete read of {0}
+tabla vacía: {0}	empty table: {0}
+tabla binaria inválida: {0}	invalid binary table: {0}
+catálogo de pintura inválido ({0}): {1} bytes, se esperaban {2}	invalid paint table ({0}): {1} bytes, expected {2}
+catálogo de pintura inválido ({0}): byte {1} = {2}	invalid paint table ({0}): byte {1} = {2}
+habilidad {0}	skill {0}
+Mesa de trabajo desbloqueada	Workbench unlocked
+PC del Centro Pokémon desbloqueado	Pokémon Center PC unlocked
+Despertar en casa al cargar	Wake up at home on load
+Desafíos del PC desbloqueados	PC challenges unlocked
+Link Play del PC desbloqueado	PC Link Play unlocked
+Tienda del PC desbloqueada	PC shop unlocked
+Mejora de inventario 1	Inventory upgrade 1
+Mejora de inventario 2	Inventory upgrade 2
+Mejora de inventario 3	Inventory upgrade 3
+Mejora de inventario 4	Inventory upgrade 4
+Menú de pausa desbloqueado	Pause menu unlocked
+Patrones desbloqueados (requiere 79)	Patterns unlocked (requires 79)
+Varias zonas de pintura desbloqueadas (requiere 79)	Several paint areas unlocked (requires 79)
+Pintura desbloqueada	Paint unlocked
+Salto desbloqueado	Jump unlocked
+Mejora de PP 1	PP upgrade 1
+Mejora de PP 2	PP upgrade 2
+Mejora de PP 3	PP upgrade 3
+Mejora de PP 4	PP upgrade 4
+Barra secundaria desbloqueada	Secondary bar unlocked
+Sellos del PC desbloqueados	PC stamps unlocked
+Tasación del PC desbloqueada	PC appraisal unlocked
+Nivel de entorno del PC desbloqueado	PC environment level unlocked
+Opción Fabricar de la mesa de trabajo	Workbench Craft option
+Por defecto	Default
+Blanco	White
+Rojo	Red
+Azul	Blue
+Amarillo	Yellow
+Verde	Green
+Aguamarina	Aquamarine
+Naranja	Orange
+Morado	Purple
+Marrón	Brown
+Cian	Cyan
+Rosa palo	Pale pink
+Lima	Lime
+Beis	Beige
+Ciruela	Plum
+Azul marino	Navy
+Negro	Black
+Gris	Gray
+Rosa	Pink
+no hay datos del juego cargados	no game data loaded
+Pokédex	Pokédex
+Hábitats	Habitats
+Fabricación	Crafting
+Cocina	Cooking
+Registrado	Registered
+Visto	Seen
+No visto	Not seen
+Construido	Built
+Descubierto	Discovered
+No descubierto	Not discovered
+Aprendida	Learned
+No aprendida	Not learned
+Conocida	Known
+Desconocida	Unknown
+Registrar todo	Register all
+Registrar	Register
+Marcar todo construido	Mark all built
+Marcar construido	Mark built
+Aprender todo	Learn all
+Aprender	Learn
+Marcar todo conocido	Mark all known
+Marcar conocida	Mark known
+Foto {0}	Photo {0}
+Ninguno	None
+Filtro {0}	Filter {0}
+Marco {0}	Frame {0}
+Absorción de líquidos	Liquid absorption
+{0} desbloqueada	{0} unlocked
+{0}: mejora de comida	{0}: food upgrade
+{0}: efecto de comida extra	{0}: extra food effect
+Buceo desbloqueado	Diving unlocked
+función {0}	function {0}
+Desconocido ({0})	Unknown ({0})
+Habitante {0}	Villager {0}
+Sin casa	No house
+Zona {0}	Zone {0}

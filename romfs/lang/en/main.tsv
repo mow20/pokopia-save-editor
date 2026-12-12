@@ -1,0 +1,406 @@
+# PokoEdit English translations: main window (browser, chrome, status strip).
+# Same format as core.tsv: "<spanish><TAB><english>", UTF-8, LF.
+
+No se pudo abrir el teclado ({0})	Could not open the keyboard ({0})
+El teclado falló ({0})	The keyboard failed ({0})
+No se pudieron guardar los ajustes: {0}	Could not save the settings: {0}
+trabajando…	working…
+No apagues la consola ni saques la microSD hasta que termine.	Do not turn the console off or remove the microSD until this finishes.
+Backup validado; copiando el CMNDAT.BIN actual a backups…	Backup validated; copying the current CMNDAT.BIN to backups…
+Copia previa hecha; escribiendo CMNDAT.BIN.tmp…	Previous copy done; writing CMNDAT.BIN.tmp…
+Temporal comprobado; apartando el CMNDAT.BIN actual…	Temporary file checked; moving the current CMNDAT.BIN aside…
+Colocando el CMNDAT.BIN restaurado…	Placing the restored CMNDAT.BIN…
+Comprobado; limpiando la copia .old…	Verified; cleaning up the .old copy…
+Extrayendo el ZIP a una carpeta temporal…	Extracting the ZIP to a temporary folder…
+Copia extraída y comprobada; revisando el save actual…	Copy extracted and checked; inspecting the current save…
+Renombrando el save actual a -old…	Renaming the current save to -old…
+Poniendo la copia restaurada en su sitio…	Putting the restored copy in place…
+Comprobando el save restaurado…	Verifying the restored save…
+Comprobación terminada…	Verification finished…
+Comprimiendo ({0}): {1}	Compressing ({0}): {1}
+Hecho	Done
+Aviso	Notice
+cerrar	close
+desplazar	scroll
+elegir	choose
+mover	move
+No se puede abrir la carpeta	Cannot open the folder
+editor de saves de Pokémon Pokopia	Pokémon Pokopia save editor
+Elige la carpeta del save (la que contiene G00 y S00)	Choose the save folder (the one with G00 and S00)
+..  (subir)	..  (up)
+save de Pokopia	Pokopia save
+recuperable (.old)	recoverable (.old)
+sin S00 (recuperar)	no S00 (recover)
+sin CMNDAT (recuperar)	no CMNDAT (recover)
+Sin subcarpetas.	No subfolders.
+Y: atajos (nx2-relink, /switch, JKSV…)   −: ajustes	Y: shortcuts (nx2-relink, /switch, JKSV…)   −: settings
+Esta carpeta es un save: pulsa X para abrirla.	This folder is a save: press X to open it.
+abrir save	open save
+entrar	enter
+abrir esta carpeta	open this folder
+subir	go up
+atajos	shortcuts
+página	page
+ajustes	settings
+salir	exit
+Último save abierto	Last save opened
+Save del port (nx2-relink)	Port save (nx2-relink)
+Raíz de la microSD	microSD root
+no existe	not found
+Ir a…	Go to…
+Confirmar antes de guardar	Confirm before saving
+Sí (recomendado)	Yes (recommended)
+No	No
+Pantalla táctil	Touch screen
+no disponible	not available
+Sí	Yes
+Olvidar la última carpeta	Forget the last folder
+vacío	empty
+Ajustes (sdmc:/switch/PokoEdit/settings.ini)	Settings (sdmc:/switch/PokoEdit/settings.ini)
+sin pintura	no paint
+Estampado {0}	Pattern {0}
+SCSHDAT.BIN: se borran {0} foto(s) de retos reiniciados	SCSHDAT.BIN: {0} photo(s) deleted for restarted photo ops
+{0} {1}: se limpian bytes residuales de la ranura vacía	{0} {1}: clearing the leftover bytes of the empty slot
+Ranura	Slot
+Barra	Bar
+{0} {1}: pintura de {2}: {3} → {4}	{0} {1}: paint of {2}: {3} → {4}
+{0} {1}: cambian los datos internos (pintura/color) de {2}	{0} {1}: the internal data (paint/color) of {2} changes
+manifiesto ilegible: {0}	unreadable manifest: {0}
+manifiesto desconocido	unknown manifest
+roto	broken
+solo CMNDAT	CMNDAT only
+ZIP ilegible	unreadable ZIP
+sin inventario	no inventory
+manifiesto ilegible	unreadable manifest
+completo	complete
+parcial	partial
+Modo recuperación: solo la pestaña Backups	Recovery mode: only the Backups tab
+Este save no tiene monedas editables	This save has no editable coins
+Faltan los datos del juego: {0}	Game data is missing: {0}
+Solo disponible en saves 2.0.1 y 3.0.0	Only available in 2.0.1 and 3.0.0 saves
+Elegir objeto	Choose item
+vacía	empty
+ (incluye sin nombre)	 (includes unnamed)
+Ranura {0}  ·  ahora: {1}  ·  {2} objetos{3}	Slot {0}  ·  now: {1}  ·  {2} items{3}
+Barra secundaria {0}  ·  ahora: {1}  ·  {2} objetos{3}	Secondary bar {0}  ·  now: {1}  ·  {2} items{3}
+Toca aquí o pulsa X para buscar por nombre o ID (#123 = ID exacto)	Tap here or press X to search by name or ID (#123 = exact ID)
+Buscar: {0}	Search: {0}
+Objeto #{0}	Item #{0}
+en la ranura	in the slot
+en tu colección	in your collection
+No hay objetos.	No items.
+Sin resultados para «{0}».	No results for «{0}».
+Objeto #{0} sin nombre: puede no existir en el juego. Pulsa A otra vez para añadirlo.	Item #{0} has no name: it may not exist in the game. Press A again to add it.
+buscar	search
+ver sin nombre	show unnamed
+solo con nombre	named only
+cancelar	cancel
+borrar búsqueda	clear search
+Búsqueda borrada	Search cleared
+Buscar objeto (nombre, número o #ID)	Search item (name, number or #ID)
+{0} resultado(s) para «{1}»	{0} result(s) for «{1}»
+Objeto sin nombre: puede no existir en el juego. Pulsa A otra vez para añadirlo	Item has no name: it may not exist in the game. Press A again to add it
+Ranura {0}: {1} ×{2}	Slot {0}: {1} ×{2}
+Antes de sustituir G00/CMNDAT.BIN se guarda una copia en {0}; el fichero nuevo se escribe aparte y se verifica.	Before replacing G00/CMNDAT.BIN a copy is saved in {0}; the new file is written separately and verified.
+Pokopia y el FTP/MTP deben estar cerrados.	Pokopia and the FTP/MTP app must be closed.
+Carpeta del save: {0}	Save folder: {0}
+CMNDAT.BIN actual: {0}	Current CMNDAT.BIN: {0}
+El save ya coincide con este backup: no se escribirá nada.	The save already matches this backup: nothing will be written.
+Solo se reemplaza G00/CMNDAT.BIN ({0}); el resto del save no cambia.	Only G00/CMNDAT.BIN is replaced ({0}); the rest of the save is unchanged.
+Antes se guarda una copia verificada del CMNDAT.BIN actual en la carpeta de backups.	A verified copy of the current CMNDAT.BIN is saved to the backups folder first.
+Se escribe CMNDAT.BIN.tmp, se comprueba y solo entonces sustituye al actual. Si algo falla, el actual se queda (o como .old).	CMNDAT.BIN.tmp is written, verified, and only then replaces the current one. If anything fails, the current one stays (or as .old).
+1. Se extrae el ZIP ({0} fichero(s), {1}) a una carpeta temporal junto al save:	1. The ZIP ({0} file(s), {1}) is extracted to a temporary folder next to the save:
+   {0}.restored-<fecha>	   {0}.restored-<date>
+2. El save actual se renombra a:	2. The current save is renamed to:
+   {0}-old-<fecha>	   {0}-old-<date>
+3. La carpeta temporal pasa a ser el save.	3. The temporary folder becomes the save.
+No se borra nada: la carpeta -old es tu vuelta atrás. Bórrala a mano cuando compruebes que Pokopia carga.	Nothing is deleted: the -old folder is your way back. Delete it by hand once Pokopia loads.
+ZIP parcial: tras el cambio el save solo tendrá lo que trae el ZIP (puede faltar alguna zona). Lo anterior queda entero en -old: comprueba tus zonas en Pokopia antes de borrarla.	Partial ZIP: after the change the save will only have what the ZIP contains (some area may be missing). The previous one stays whole in -old: check your areas in Pokopia before deleting it.
+También quedan en -old (no son G00/B00/S00): {0} elemento(s).	Also left in -old (not G00/B00/S00): {0} item(s).
+Nota: {0}	Note: {0}
+Espacio necesario: {0}  ·  libre: {1}	Space needed: {0}  ·  free: {1}
+Espacio necesario: {0}	Space needed: {0}
+El save ya es igual a este backup: no se recarga y los cambios sin guardar del editor SIGUEN pendientes (B para descartarlos).	The save already equals this backup: it is not reloaded and the editor's unsaved changes are STILL pending (B to discard them).
+Se perderán los cambios sin guardar del editor.	The editor's unsaved changes will be lost.
+¿Guardar estos cambios?	Save these changes?
+{0} cambio(s) en {1}	{0} change(s) in {1}
+guardar	save
+volver a editar	back to editing
+¿Restaurar este backup?	Restore this backup?
+solo G00/CMNDAT.BIN (en sitio)	G00/CMNDAT.BIN only (in place)
+ZIP completo · se extrae y se cambian carpetas	complete ZIP · extracted and folders swapped
+ZIP parcial · se extrae y se cambian carpetas	partial ZIP · extracted and folders swapped
+ZIP sin inventario · se extrae y se cambian carpetas	ZIP without inventory · extracted and folders swapped
+{0}  ·  {1}  ·  {2}	{0}  ·  {1}  ·  {2}
+Versión del backup: {0}  ·  partida actual: {1}	Backup version: {0}  ·  current save: {1}
+Cambia la versión del save: solo X restaura (A o B cancelan).	This changes the save version: only X restores (A or B cancel).
+El CMNDAT actual no se puede identificar: solo X lo reemplaza (A o B cancelan).	The current CMNDAT cannot be identified: only X replaces it (A or B cancel).
+restaurar igualmente	restore anyway
+restaurar	restore
+Cambios sin guardar	Unsaved changes
+{0} cambio(s) se perderán si sales ahora:	{0} change(s) will be lost if you leave now:
+… y {0} más	… and {0} more
+seguir editando	keep editing
+salir sin guardar	leave without saving
+Monedas	Coins
+Inventario	Inventory
+Jugador	Player
+Backups	Backups
+Habitantes	Villagers
+Habilidades	Abilities
+Catálogo	Catalogue
+Fotos	Photos
+Flags	Flags
+Este save (1.0.4) no guarda Life Coins editables.	This save (1.0.4) stores no editable Life Coins.
+Al abrir: {0}  (sin guardar)	On open: {0}  (unsaved)
+−100 / +100 (mantén para repetir)	−100 / +100 (hold to repeat)
+escribir el valor exacto	type the exact value
+El juego guarda un entero de 32 bits; el editor no pasa de 9.999.999.	The game stores a 32-bit integer; the editor stops at 9,999,999.
+ «{0}»	 «{0}»
+ solo ocupadas	 occupied only
+ solo vacías	 empty only
+Filtro:{0}{1}  ·  {2} de 130  ·  B quita el filtro	Filter:{0}{1}  ·  {2} of 130  ·  B clears the filter
+130 ranuras  ·  {0} ocupadas  ·  0-119 principal, B1-B10 barra secundaria  ·  X busca o filtra	130 slots  ·  {0} occupied  ·  0-119 main, B1-B10 secondary bar  ·  X searches or filters
+— vacía —	— empty —
+Ninguna ranura coincide con el filtro. Pulsa B para quitarlo.	No slot matches the filter. Press B to clear it.
+El nombre guardado no es UTF-8 válido o no tiene terminador.	The stored name is not valid UTF-8 or has no terminator.
+No se edita para no dañar el save; usa PokoHex si necesitas repararlo.	It is not edited so the save is not damaged; use PokoHex if you need to repair it.
+(sin nombre)	(no name)
+Al abrir: «{0}»  (sin guardar)	On open: «{0}»  (unsaved)
+A = cambiar nombre (máx. 24 bytes UTF-8, sin caracteres de control)	A = rename (max. 24 UTF-8 bytes, no control characters)
+Se actualizan las copias del nombre que coincidían con él al abrir el save.	Copies of the name that matched it when the save was opened are updated.
+MODO RECUPERACIÓN: {0}. Solo funciona esta pestaña: A restaura un backup, X crea uno del estado actual. No se puede editar ni guardar.	RECOVERY MODE: {0}. Only this tab works: A restores a backup, X creates one of the current state. Editing and saving are disabled.
+BLOQUEADA por una restauración 0.4/0.5 sin terminar ({0}). 0.6 no la resuelve ni la toca: usa la versión anterior o el PC. Sin editar, guardar, restaurar ni backups.	LOCKED by an unfinished 0.4/0.5 restore ({0}). 0.6 does not resolve or touch it: use the previous version or the PC. No editing, saving, restoring or backups.
+Último backup ZIP: {0}  ·  {1}	Last ZIP backup: {0}  ·  {1}
+Aún no hay backups ZIP: pulsa X para crear uno.	No ZIP backups yet: press X to create one.
+{0} backups  ·  {1} en total	{0} backups  ·  {1} in total
+{0}  ·  libre en la SD: {1}	{0}  ·  free on the SD: {1}
+{0}  ·  poco espacio: borra backups viejos desde el PC	{0}  ·  low space: delete old backups from the PC
+Sin backups en {0}	No backups in {0}
+Selecciona un backup.	Select a backup.
+Tipo: {0}	Type: {0}
+ZIP del save (G00/B00/S00)	save ZIP (G00/B00/S00)
+copia suelta de CMNDAT.BIN	loose copy of CMNDAT.BIN
+Fecha: {0}	Date: {0}
+Tamaño: {0}	Size: {0}
+Estado: {0}	Status: {0}
+Motivo: {0}	Reason: {0}
+Versión del save: {0}	Save version: {0}
+{0} ficheros, {1} carpetas	{0} files, {1} folders
+Creado con {0}	Created with {0}
+El ZIP no se puede leer ({0}): no se puede restaurar.	The ZIP cannot be read ({0}): it cannot be restored.
+Sin manifiesto de PokoEdit: se puede restaurar, pero no retira ficheros.	No PokoEdit manifest: it can be restored, but files are not removed.
+Manifiesto ilegible o desconocido ({0}): al restaurar se revisará y puede rechazarse.	Unreadable or unknown manifest ({0}): it will be checked on restore and may be rejected.
+formato desconocido	unknown format
+Vacío o incompleto: no se puede restaurar.	Empty or incomplete: it cannot be restored.
+Restaurar solo cambia G00/CMNDAT.BIN.	Restoring only changes G00/CMNDAT.BIN.
+Carpeta: {0}/ (cópiala al PC por FTP/MTP o USB)	Folder: {0}/ (copy it to the PC over FTP/MTP or USB)
+MODO RECUPERACIÓN	RECOVERY MODE
+• {0} cambio(s) sin guardar	• {0} unsaved change(s)
+sin cambios	no changes
+(nombre inválido)	(invalid name)
+Último backup OK: {0}	Last OK backup: {0}
+Cierra Pokopia y el FTP/MTP antes de guardar o restaurar.	Close Pokopia and the FTP/MTP app before saving or restoring.
+pestaña	tab
+volver	back
+exacto	exact
+poner objeto	place item
+opciones	options
+cantidad	quantity
+vaciar	empty
+buscar/filtro	search/filter
+quitar filtro	clear filter
+cambiar nombre	rename
+backup ZIP	ZIP backup
+restaurar…	restore…
+backup completo	full backup
+refrescar	refresh
+carpeta de save incompleta: {0}	incomplete save folder: {0}
+Restauración 0.4/0.5 pendiente en otra carpeta: {0}	0.4/0.5 restore pending in another folder: {0}
+restauración de PokoEdit 0.4/0.5 sin terminar	unfinished PokoEdit 0.4/0.5 restore
+\nCarpeta: {0}	\nFolder: {0}
+\n(no se puede leer qué carpeta)	\n(cannot read which folder)
+Hay una restauración de PokoEdit 0.4/0.5 sin terminar:\n{0}{1}\n\nPokoEdit 0.6 ya no usa journals y no la resuelve. Termínala o deshazla con la versión anterior de PokoEdit, o revisa el save y ese fichero desde el PC. Hasta entonces esta carpeta queda bloqueada: no se puede editar, guardar, restaurar ni crear backups.	There is an unfinished PokoEdit 0.4/0.5 restore:\n{0}{1}\n\nPokoEdit 0.6 no longer uses journals and does not resolve it. Finish it, or undo it with the previous version of PokoEdit, or check the save and that file on the PC. Until then this folder stays locked: no editing, saving, restoring or creating backups.
+La carpeta no es un save completo ({0}).\n\nModo recuperación: solo la pestaña Backups (restaurar o crear un backup). No se puede editar ni guardar.	The folder is not a complete save ({0}).\n\nRecovery mode: only the Backups tab (restore or create a backup). Editing and saving are disabled.
+No se pudo abrir el save:\n{0}\n\nModo recuperación: solo la pestaña Backups (restaurar o crear un backup). No se puede editar ni guardar.	Could not open the save:\n{0}\n\nRecovery mode: only the Backups tab (restore or create a backup). Editing and saving are disabled.
+Save recuperado desde CMNDAT.BIN.old (promoción interrumpida). Revisa los datos y haz un backup completo con − antes de guardar.	Save recovered from CMNDAT.BIN.old (interrupted promotion). Check the data and make a full backup with − before saving.
+Save 1.0.4: monedas no editables; abre Inventario	1.0.4 save: coins not editable; open Inventory
+Aviso: hay un CMNDAT.BIN.tmp huérfano; no se ha usado	Notice: there is an orphan CMNDAT.BIN.tmp; it was not used
+Carpeta bloqueada por una restauración 0.4/0.5: no se puede {0}. Usa la versión anterior o el PC	Folder locked by a 0.4/0.5 restore: cannot {0}. Use the previous version or the PC
+No hay carpeta de save abierta	No save folder is open
+crear un backup completo	create a full backup
+Creando backup ZIP…	Creating ZIP backup…
+Cierra el juego. Leyendo G00/B00/S00…	Close the game. Reading G00/B00/S00…
+Backup ZIP creado y verificado: {0}	ZIP backup created and verified: {0}
+No se pudo crear el backup completo:\n{0}	Could not create the full backup:\n{0}
+El backup ZIP falló	The ZIP backup failed
+Backup vacío o incompleto: no se puede restaurar	Empty or incomplete backup: it cannot be restored
+Revisando el backup…	Checking the backup…
+No se puede restaurar {0}:\n{1}	Cannot restore {0}:\n{1}
+Restaurando…	Restoring…
+Validando el backup…	Validating the backup…
+restauración fallida: el save no está verificado (ver aviso)	failed restore: the save is not verified (see notice)
+Modo recuperación: no se puede guardar	Recovery mode: saving is disabled
+Sin cambios que guardar	No changes to save
+SCSHDAT.BIN quedó en un estado desconocido en un guardado anterior.\nRevísalo desde el PC y reabre el save. No se escribe nada.	SCSHDAT.BIN was left in an unknown state by an earlier save.\nCheck it on the PC and reopen the save. Nothing is written.
+Fotos en estado desconocido: no se guarda	Photos in an unknown state: not saving
+No se guarda: {0}\n\nCierra Pokopia y el FTP/MTP, sal del editor y vuelve a abrir el save. No se ha escrito nada.	Not saving: {0}\n\nClose Pokopia and the FTP/MTP app, leave the editor and open the save again. Nothing has been written.
+El save cambió en la SD: no se guarda	The save changed on the SD: not saving
+Guardando fotos…	Saving photos…
+Copia de seguridad de SCSHDAT.BIN, escritura aparte y verificación…	Backing up SCSHDAT.BIN, writing separately and verifying…
+\n\nNo se ha escrito nada (tampoco CMNDAT.BIN).	\n\nNothing has been written (CMNDAT.BIN either).
+Error al guardar las fotos	Error saving the photos
+Fotos guardadas y verificadas.\nAviso: {0}	Photos saved and verified.\nNotice: {0}
+Fotos guardadas y verificadas. Ya puedes abrir Pokopia.	Photos saved and verified. You can open Pokopia now.
+Guardando y verificando…	Saving and verifying…
+Copia de seguridad de CMNDAT.BIN, escritura aparte y verificación…	Backing up CMNDAT.BIN, writing separately and verifying…
+Sin cambios reales que guardar	No real changes to save
+Guardado y verificado.\nAviso: {0}	Saved and verified.\nNotice: {0}
+Guardado, con limpieza pendiente (ver aviso)	Saved, with cleanup pending (see notice)
+Guardado y verificado. Ya puedes abrir Pokopia.	Saved and verified. You can open Pokopia now.
+Deshaciendo el guardado de fotos…	Undoing the photo save…
+CMNDAT.BIN falló: SCSHDAT.BIN vuelve a su copia verificada…	CMNDAT.BIN failed: SCSHDAT.BIN goes back to its verified copy…
+No se pudo guardar:\n{0}	Could not save:\n{0}
+Error al guardar	Error saving
+Life Coins (0 a 9.999.999)	Life Coins (0 to 9,999,999)
+Monedas: {0}	Coins: {0}
+Recortado al máximo: 9.999.999	Clamped to the maximum: 9,999,999
+Valor vacío: no se cambia nada	Empty value: nothing is changed
+Valor no válido «{0}»: escribe solo cifras	Invalid value «{0}»: type digits only
+Cantidad (1 a 99)	Quantity (1 to 99)
+Cantidad sin cambios ({0}, por encima de 99)	Quantity unchanged ({0}, above 99)
+Cantidad: {0} (máximo)	Quantity: {0} (maximum)
+Cantidad: {0}	Quantity: {0}
+Mínimo 1; para vaciar la ranura usa Y	Minimum 1; to empty the slot press Y
+Ranura {0}  ·  {1}	Slot {0}  ·  {1}
+Barra {0}  ·  {1}	Bar {0}  ·  {1}
+Cambiar objeto…	Change item…
+Cantidad exacta…	Exact quantity…
+Cantidad 99	Quantity 99
+Vaciar ranura	Empty slot
+Deshacer cambios de esta ranura	Undo changes to this slot
+Pintura…	Paint…
+Buscar y filtrar el inventario	Search and filter the inventory
+Buscar por nombre o ID…	Search by name or ID…
+Todas las ranuras	All slots
+actual	current
+Solo ocupadas	Occupied only
+Solo vacías	Empty only
+Quitar filtro y búsqueda	Clear filter and search
+La pantalla táctil no está disponible	The touch screen is not available
+Ranura {0} como al abrir	Slot {0} as when opened
+Buscar en el inventario (nombre, ID o ranura)	Search the inventory (name, ID or slot)
+Filtro quitado	Filter cleared
+No hay backups que restaurar	No backups to restore
+Lista de backups actualizada	Backup list refreshed
+Nombre inválido: no se edita	Invalid name: it is not edited
+Nombre del jugador	Player name
+Nombre sin cambios	Name unchanged
+Nombre actualizado	Name updated
+Error: {0}	Error: {0}
+Ya está en 0	Already at 0
+Ya está en el máximo (9.999.999)	Already at the maximum (9,999,999)
+Ranura {0} vaciada ({1}). Deshacer: A > opciones	Slot {0} emptied ({1}). Undo: A > options
+Ya tiene 99	Already at 99
+Restauración cancelada	Restore cancelled
+Esta carpeta no es un save: {0}. Elige la que contiene G00 y S00.	This folder is not a save: {0}. Choose the one with G00 and S00.
+Catálogo no disponible: el selector mostrará IDs	Catalogue not available: the picker will show IDs
+romfs no disponible	romfs not available
+Datos del juego no disponibles: solo monedas, inventario y jugador	Game data not available: coins, inventory and player only
+falta S00/SYDAT.BIN	S00/SYDAT.BIN is missing
+G00/CMNDAT.BIN no es válido: {0}	G00/CMNDAT.BIN is not valid: {0}
+hay copias .old pendientes: {0}	pending .old copies: {0}
+Ese ID de objeto no existe en esta versión del save	That item ID does not exist in this save version
+SCSHDAT.BIN se restauró en disco, pero no se pudo reconstruir en memoria. Cierra el editor y vuelve a abrir el save antes de guardar; no se escribe nada.	SCSHDAT.BIN was restored on disk but could not be rebuilt in memory. Close the editor and reopen the save before saving; nothing is written.
+Fotos pendientes de reabrir: no se guarda	Photos pending reopen: not saving
+memoria insuficiente para guardar CMNDAT.BIN	not enough memory to save CMNDAT.BIN
+# Photo crash-safety (2026-12-12)
+memoria insuficiente al guardar SCSHDAT.BIN	out of memory while saving SCSHDAT.BIN
+Deshaciendo el guardado de fotos.	Undoing the photo save.
+CMNDAT.BIN cambió durante el guardado: SCSHDAT.BIN vuelve a su copia.	CMNDAT.BIN changed during the save: SCSHDAT.BIN goes back to its copy.
+memoria insuficiente al preparar el rollback	out of memory while preparing the rollback
+CMNDAT.BIN cambió en la SD durante el guardado de fotos ({0}) y SCSHDAT.BIN no se pudo devolver: {1}. Restaura el save completo desde Backups o el PC.	CMNDAT.BIN changed on the SD during the photo save ({0}) and SCSHDAT.BIN could not be put back: {1}. Restore the whole save from Backups or the PC.
+CMNDAT cambiado durante el guardado de fotos	CMNDAT changed during the photo save
+memoria insuficiente para comprobar CMNDAT.BIN	out of memory while checking CMNDAT.BIN
+memoria insuficiente para confirmar CMNDAT.BIN	out of memory while confirming CMNDAT.BIN
+No se pudo confirmar el estado de CMNDAT.BIN en la SD.\n{0}\n{1}\n\nNo se toca ningún fichero más: el par CMNDAT/SCSHDAT no está confirmado. Restaura el save completo desde Backups o el PC (copia verificada de CMNDAT.BIN: {2}{3}).	Could not confirm the state of CMNDAT.BIN on the SD.\n{0}\n{1}\n\nNo other file is touched: the CMNDAT/SCSHDAT pair is not confirmed. Restore the whole save from Backups or the PC (verified CMNDAT.BIN copy: {2}{3}).
+ninguna	none
+; copia verificada de SCSHDAT.BIN: {0}	; verified SCSHDAT.BIN copy: {0}
+CMNDAT.BIN en estado desconocido	CMNDAT.BIN in an unknown state
+memoria insuficiente al preparar el rollback de SCSHDAT.BIN	out of memory while preparing the SCSHDAT.BIN rollback
+No se pudo guardar CMNDAT.BIN:\n{0}\n\nEl rollback de SCSHDAT.BIN no se completó ({1}).\n{2}\nCopia verificada de CMNDAT.BIN: {3}\nCopia verificada de SCSHDAT.BIN: {4}\nNo se escribe nada más.	Could not save CMNDAT.BIN:\n{0}\n\nThe SCSHDAT.BIN rollback did not finish ({1}).\n{2}\nVerified CMNDAT.BIN copy: {3}\nVerified SCSHDAT.BIN copy: {4}\nNothing else is written.
+El estado de SCSHDAT.BIN no está confirmado: revísalo desde el PC antes de tocar nada.	The state of SCSHDAT.BIN is not confirmed: check it on the PC before touching anything.
+SCSHDAT.BIN conserva el guardado de fotos: restáuralo desde su copia verificada antes de seguir.	SCSHDAT.BIN still holds the photo save: restore it from its verified copy before continuing.
+rollback de SCSHDAT.BIN incompleto	incomplete SCSHDAT.BIN rollback
+el save en la SD no coincide ni con el original ni con lo que se intentó guardar	the save on the SD matches neither the original nor what was being saved
+no hay un guardado pendiente que confirmar	there is no pending save to confirm
+SCSHDAT.BIN se restauró y verificó en disco, pero no se pudo recargar en memoria: cierra y vuelve a abrir el save completo. No se guarda nada.	SCSHDAT.BIN was restored and verified on disk, but it could not be reloaded into memory: close and reopen the whole save. Nothing is saved.
+fotos restauradas en disco: reabre el save entero	photos restored on disk: reopen the whole save
+SCSHDAT.BIN restaurado en disco: cierra y reabre el save completo; no se guarda nada hasta entonces	SCSHDAT.BIN restored on disk: close and reopen the whole save; nothing is saved until then
+SCSHDAT.BIN restaurado en disco	SCSHDAT.BIN restored on disk
+La pareja CMNDAT/SCSHDAT quedó verificada, pero el editor no pudo recargar las fotos en memoria.	The CMNDAT/SCSHDAT pair was verified, but the editor could not reload the photos into memory.
+Cierra PokoEdit y vuelve a abrir el save completo; no se guarda nada hasta entonces.	Close PokoEdit and reopen the whole save; nothing is saved until then.
+reabre el save completo	reopen the whole save
+# Photo pair journal (2026-12-12)
+guardado de fotos sin confirmar: restaura el par y borra el journal	unconfirmed photo save: restore the pair and delete the journal
+guardado de fotos sin confirmar (journal en la SD)	unconfirmed photo save (journal on the SD)
+memoria insuficiente para comprobar el journal de fotos	out of memory while checking the photo journal
+Guardado de fotos pendiente: no se guarda	Photo save pending: not saving
+memoria insuficiente	out of memory
+No se pudo retirar el journal de fotos ({0}): bórralo desde el PC antes de volver a guardar.	The photo journal could not be removed ({0}): delete it from the PC before saving again.
+memoria insuficiente para preparar el journal de fotos	out of memory while preparing the photo journal
+No se guarda: {0}\n\nNo se ha escrito nada (tampoco SCSHDAT.BIN).	Not saving: {0}\n\nNothing has been written (SCSHDAT.BIN either).
+No se pudo preparar el guardado de fotos	Could not prepare the photo save
+No se pudo guardar SCSHDAT.BIN:\n{0}{1}{2}	Could not save SCSHDAT.BIN:\n{0}{1}{2}
+Fotos guardadas; journal pendiente (ver aviso)	Photos saved; journal pending (see notice)
+Sin cambios; journal pendiente (ver aviso)	No changes; journal pending (see notice)
+CMNDAT.BIN cambió en la SD durante el guardado de fotos ({0}). SCSHDAT.BIN se ha devuelto a como estaba y verificado. No se ha escrito CMNDAT y no se puede confirmar el par: restaura el save completo desde Backups o el PC. El journal de fotos sigue en la SD y bloquea hasta que lo borres.	CMNDAT.BIN changed on the SD during the photo save ({0}). SCSHDAT.BIN has been put back as it was and verified. CMNDAT has not been written and the pair cannot be confirmed: restore the whole save from Backups or the PC. The photo journal is still on the SD and blocks until you delete it.
+CMNDAT.BIN cambió en la SD durante el guardado de fotos ({0}). SCSHDAT.BIN se restauró y verificó en disco, pero no se pudo recargar en memoria ({1}). Restaura el save completo desde Backups o el PC; el journal sigue bloqueando.	CMNDAT.BIN changed on the SD during the photo save ({0}). SCSHDAT.BIN was restored and verified on disk, but it could not be reloaded into memory ({1}). Restore the whole save from Backups or the PC; the journal still blocks.
+rollback de SCSHDAT.BIN en estado desconocido	SCSHDAT.BIN rollback in an unknown state
+memoria insuficiente durante el guardado	out of memory during the save
+no se pudo crear el journal de fotos: {0}	the photo journal could not be created: {0}
+no se pudo borrar {0}: {1}	could not delete {0}: {1}
+{0} sigue en la SD	{0} is still on the SD
+memoria insuficiente al deshacer el guardado: SCSHDAT.BIN no se ha tocado, pero pueden quedar {0} y {1} auxiliares; revísalos desde el PC	out of memory while undoing the save: SCSHDAT.BIN has not been touched, but {0} and {1} may be left behind; check them on the PC
+No se pudo guardar CMNDAT.BIN:\n{0}\n\nSCSHDAT.BIN (fotos) se ha devuelto a como estaba y se ha verificado: la SD queda como antes. Los cambios siguen pendientes.{1}	Could not save CMNDAT.BIN:\n{0}\n\nSCSHDAT.BIN (photos) has been put back as it was and verified: the SD is as before. The changes are still pending.{1}
+No se pudo guardar CMNDAT.BIN:\n{0}\n\nEl rollback de SCSHDAT.BIN falló y su estado no está confirmado ({1}).\nCopia verificada de SCSHDAT.BIN: {2}\nNo se puede volver a guardar hasta reabrir o restaurar el par.	Could not save CMNDAT.BIN:\n{0}\n\nThe SCSHDAT.BIN rollback failed and its state is not confirmed ({1}).\nVerified SCSHDAT.BIN copy: {2}\nNo further save can run until the pair is reopened or restored.
+\nNo se puede comprobar el journal: {0}	\nThe journal cannot be checked: {0}
+rollback de SCSHDAT.BIN fallido	failed SCSHDAT.BIN rollback
+No se pudo guardar CMNDAT.BIN:\n{0}\n\nY no se pudo devolver SCSHDAT.BIN a como estaba:\n{1}\nCopia verificada de SCSHDAT.BIN: {2}\nLos dos ficheros no coinciden: restaura el save completo desde Backups o el PC y borra el journal. No se puede volver a guardar hasta entonces.	Could not save CMNDAT.BIN:\n{0}\n\nAnd SCSHDAT.BIN could not be put back as it was:\n{1}\nVerified SCSHDAT.BIN copy: {2}\nThe two files do not match: restore the whole save from Backups or the PC and delete the journal. No further save can run until then.
+CMNDAT.BIN sin confirmar tras la adopción	CMNDAT.BIN unconfirmed after adoption
+ El journal de fotos sigue bloqueando.	 The photo journal still blocks.
+CMNDAT.BIN parecía ser el nuevo fichero verificado, pero el editor no pudo confirmarlo en la SD ({0}): puede haber cambiado. No se escribe nada más: cierra y vuelve a abrir el save. Backup de CMNDAT.BIN: {1}.{2}	CMNDAT.BIN looked like the new verified file, but the editor could not confirm it on the SD ({0}): it may have changed. Nothing else is written: close and reopen the save. CMNDAT.BIN backup: {1}.{2}
+memoria insuficiente para comprobarlo	out of memory while checking it
+No se pudo guardar CMNDAT.BIN:\n{0}\n\nSCSHDAT.BIN se ha restaurado y verificado en disco, pero no se pudo recargar en memoria ({1}). Cierra y vuelve a abrir el save completo; el journal sigue en la SD: si los datos son correctos, bórralo desde el PC; si no, restaura un ZIP completo. + está bloqueado.	Could not save CMNDAT.BIN:\n{0}\n\nSCSHDAT.BIN was restored and verified on disk, but it could not be reloaded into memory ({1}). Close and reopen the whole save; the journal is still on the SD: if the data is correct, delete it from the PC; if not, restore a full ZIP. + is locked.
+el journal no se pudo verificar: {0}	the journal could not be verified: {0}
+los bytes no coinciden	the bytes do not match
+ya hay un journal de fotos pendiente ({0}): restaura el par completo y bórralo desde el PC	a photo journal is already pending ({0}): restore the complete pair and delete it from the PC
+{0} no está en la SD tras crearlo	{0} is not on the SD after creating it
+El journal de fotos sigue en la SD: bórralo desde el PC y vuelve a abrir el save.	The photo journal is still on the SD: delete it from the PC and reopen the save.
+Hay un guardado de fotos sin confirmar: PokoEdit no puede saber si CMNDAT.BIN y SCSHDAT.BIN coinciden.\nJournal: {0} (o su .tmp){1}\n\nRestaura un ZIP completo (SCSHDAT.BIN y CMNDAT.BIN de la misma copia) desde Backups o el PC; no restaures solo uno de los dos. Después borra ese journal desde el PC. Hasta entonces no se puede editar ni guardar.	There is an unconfirmed photo save: PokoEdit cannot tell whether CMNDAT.BIN and SCSHDAT.BIN match.\nJournal: {0} (or its .tmp){1}\n\nRestore a full ZIP (SCSHDAT.BIN and CMNDAT.BIN from the same copy) from Backups or the PC; do not restore only one of them. Then delete that journal from the PC. Until then nothing can be edited or saved.
+Hay un guardado de fotos sin confirmar (journal: {0} o su .tmp).\n{1}\n\nRestaura un ZIP completo (SCSHDAT.BIN y CMNDAT.BIN de la misma copia) desde Backups o el PC; no restaures solo uno de los dos. Después borra el journal desde el PC. No se guarda nada.	There is an unconfirmed photo save (journal: {0} or its .tmp).\n{1}\n\nRestore a full ZIP (SCSHDAT.BIN and CMNDAT.BIN from the same copy) from Backups or the PC; do not restore only one of them. Then delete the journal from the PC. Nothing is saved.
+Guardado de fotos pendiente: operación bloqueada	Photo save pending: operation blocked
+restaurar solo CMNDAT.BIN	restore only CMNDAT.BIN
+un fichero cambió durante el guardado	a file changed during the save
+El guardado terminó, pero al releer los ficheros cambió algo ({0}). El journal sigue en la SD: restaura un ZIP completo y bórralo desde el PC. No se guarda nada más.	The save finished, but re-reading the files found a change ({0}). The journal is still on the SD: restore a full ZIP and delete it from the PC. Nothing else is saved.
+un fichero cambió durante el rollback de fotos	a file changed during the photo rollback
+No se pudo guardar CMNDAT.BIN:\n{0}\n\nSCSHDAT.BIN se ha devuelto a como estaba y verificado, pero al releer los ficheros cambió algo ({1}). No se puede confirmar el par: restaura un ZIP completo y borra el journal. No se puede volver a guardar hasta entonces.	Could not save CMNDAT.BIN:\n{0}\n\nSCSHDAT.BIN has been put back as it was and verified, but re-reading the files found a change ({1}). The pair cannot be confirmed: restore a full ZIP and delete the journal. No further save can run until then.
+El ZIP no contiene G00/CMNDAT.BIN y G00/SCSHDAT.BIN con datos: no sirve para recuperar un guardado de fotos sin confirmar. Usa un ZIP completo de la misma copia.	The ZIP does not contain G00/CMNDAT.BIN and G00/SCSHDAT.BIN with data: it cannot recover an unconfirmed photo save. Use a full ZIP from the same copy.
+ZIP sin el par de fotos: no se restaura	ZIP without the photo pair: not restored
+un fichero cambió durante el guardado de fotos	a file changed during the photo save
+\n\nEl par CMNDAT/SCSHDAT no está confirmado (rutas arriba). Revísalo desde el PC.	\n\nThe CMNDAT/SCSHDAT pair is not confirmed (paths above). Check it on the PC.
+; queda {0}, bórralo desde el PC	; {0} is left behind, delete it from the PC
+no se pudo publicar el journal de fotos: {0}{1}	the photo journal could not be published: {0}{1}
+; el marcador sigue en la SD, bórralo desde el PC	; the marker is still on the SD, delete it from the PC
+no se pudo asegurar el journal de fotos: {0}{1}	the photo journal could not be secured: {0}{1}
+SCSHDAT.BIN es de otra versión que CMNDAT.BIN	SCSHDAT.BIN is from a different version than CMNDAT.BIN
+El SCSHDAT.BIN restaurado no se puede abrir o no coincide con CMNDAT.BIN ({0}). NO borres el journal: restaura otra copia completa.	The restored SCSHDAT.BIN cannot be opened or does not match CMNDAT.BIN ({0}). Do NOT delete the journal: restore another full copy.
+Hay un guardado de fotos sin confirmar ({0}): no se puede {1} hasta restaurar un ZIP completo y borrar el journal desde el PC.	There is an unconfirmed photo save ({0}): {1} is not possible until a full ZIP is restored and the journal is deleted from the PC.
+Hay un journal de fotos antiguo (global, sin carpeta): {0}{1}\n\nBloquea todas las carpetas. Revisa las carpetas de save, restaura un ZIP completo de las que estén mezcladas y borra ese journal a mano desde el PC cuando todas estén bien. Hasta entonces no se puede editar ni guardar.	There is an old photo journal (global, no folder): {0}{1}\n\nIt blocks every folder. Check the save folders, restore a full ZIP for the mixed ones and delete that journal manually from the PC when all are correct. Until then nothing can be edited or saved.
+El journal de fotos antiguo ({0}) es global y bloquea todas las carpetas: no se puede {1} hasta revisarlas y borrarlo a mano desde el PC.	The old photo journal ({0}) is global and blocks every folder: {1} is not possible until they are checked and it is deleted manually from the PC.
+El journal de fotos antiguo es global: revisa todas las carpetas de save y bórralo a mano; no lo borres solo por esta restauración.	The old photo journal is global: check every save folder and delete it manually; do not delete it just because of this restore.
+Hay un journal de fotos antiguo (global): {0}\n{1}\n\nBloquea todas las carpetas. Revisa las carpetas de save y bórralo a mano desde el PC cuando todas estén bien. No se guarda nada.	There is an old photo journal (global): {0}\n{1}\n\nIt blocks every folder. Check the save folders and delete it manually from the PC when all are correct. Nothing is saved.
+hay un journal de fotos antiguo global ({0}): revisa todas las carpetas y bórralo a mano desde el PC	there is an old global photo journal ({0}): check every folder and delete it manually from the PC
+hay un journal de una versión anterior para esta carpeta ({0}): restaura el par completo y bórralo desde el PC	there is a journal from a previous build for this folder ({0}): restore the complete pair and delete it from the PC
+Sin cambios: {0} ya coincide con el save.\nAviso: {1}	No changes: {0} already matches the save.\nNotice: {1}
+Sin cambios; aviso pendiente	No changes; notice pending

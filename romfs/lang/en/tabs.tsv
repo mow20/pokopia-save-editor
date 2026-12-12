@@ -1,0 +1,244 @@
+# PokoEdit English translations: editor tabs (coins, inventory, player, backups).
+# Same format as core.tsv: "<spanish><TAB><english>", UTF-8, LF.
+Todas las zonas	All zones
+Buscar habitante (nombre o ID)	Search villager (name or ID)
+Búsqueda quitada	Search cleared
+Buscar: «{0}»  ·  {1} de {2} habitantes	Search: «{0}»  ·  {1} of {2} villagers
+Todos los habitantes están en la misma zona	All villagers are in the same zone
+Zona: {0}  ·  {1} de {2} habitantes	Zone: {0}  ·  {1} of {2} villagers
+No se puede leer el habitante	Cannot read the villager
+Amistad: {0}	Friendship: {0}
+Amistad de {0}: {1}	Friendship of {0}: {1}
+Conversación del nombre: {0}	Name conversation: {0}
+terminada	finished
+no terminada	not finished
+No se puede deshacer: el save no está cargado	Cannot undo: no save is loaded
+{0} como al abrir	{0} as when opened
+Amistad (0 a {0})	Friendship (0 to {0})
+Amistad: máximo {0}	Friendship: max {0}
+{0}  ·  amistad {1}	{0}  ·  friendship {1}
+Amistad exacta…	Exact friendship…
+0 a {0}	0 to {0}
+Amistad máxima ({0})	Max friendship ({0})
+Conversación del nombre: marcar no terminada	Name conversation: mark as not finished
+Conversación del nombre: marcar terminada	Name conversation: mark as finished
+Deshacer cambios de este habitante	Undo changes to this villager
+Habitantes solo está disponible en saves 2.0.1 o 3.0.0 con los datos del juego.	Villagers is only available on 2.0.1 or 3.0.0 saves with the game data.
+Carga un save 2.0.1 o 3.0.0 con romfs:/data para editar residentes.	Load a 2.0.1 or 3.0.0 save with romfs:/data to edit villagers.
+Filtro:	Filter:
+  ·  {0} de {1} habitantes  ·  B quita el filtro	  ·  {0} of {1} villagers  ·  B clears the filter
+1050 residentes  ·  {0} con datos  ·  X busca  ·  Y cambia de zona	1050 villagers  ·  {0} with data  ·  X searches  ·  Y switches zone
+amistad {0}	friendship {0}
+Ningún habitante coincide con el filtro. Pulsa B para quitarlo.	No villager matches the filter. Press B to clear it.
+Selecciona un habitante.	Select a villager.
+Sin habitantes que mostrar.	No villagers to show.
+Amistad	Friendship
+(al abrir: {0})	(when opened: {0})
+Puntos de agradecimiento	Gratitude points
+Nivel de regalo recibido	Gift received level
+Esperando regalo	Waiting for gift
+Conversación del nombre	Name conversation
+Terminada	Finished
+No terminada	Not finished
+Casa	House
+Sin casa asignada	No house assigned
+Casa (zona)	House (zone)
+ID de casa	House ID
+Último bloque	Last block
+←/→ amistad  ·  A opciones	←/→ friendship  ·  A options
+amistad	friendship
+zona	zone
+No hay habitantes que editar	No villagers to edit
+«{0}» ya está aprendido	«{0}» is already learned
+Movimiento «{0}» aprendido	Move «{0}» learned
+«{0}» ya tiene la mejora de comida	«{0}» already has the food boost
+Mejora de comida desbloqueada: «{0}»	Food boost unlocked: «{0}»
+Buceo ya está desbloqueado	Diving is already unlocked
+La absorción de líquidos ya está desbloqueada	Liquid absorption is already unlocked
+Absorción de líquidos desbloqueada	Liquid absorption unlocked
+«{0}» ya está aprendida	«{0}» is already learned
+Reacción «{0}» aprendida	Reaction «{0}» learned
+Todas las reacciones ya están aprendidas	All reactions are already learned
+1 reacción aprendida	1 reaction learned
+{0} reacciones aprendidas	{0} reactions learned
+{0} (alguna falló: {1})	{0} (some failed: {1})
+No se pudo leer ese hueco del anillo	Could not read that wheel slot
+Ese hueco ya está así	That slot is already like that
+Movimiento {0}: {1}	Move {0}: {1}
+Reacción {0}: {1}	Reaction {0}: {1}
+ya aprendido	already learned
+Desbloquear mejora de comida	Unlock food boost
+ya desbloqueada	already unlocked
+aprende el movimiento antes	learn the move first
+Desbloquear Buceo	Unlock Diving
+ya desbloqueado	already unlocked
+aprende Surf antes	learn Surf first
+Desbloquear absorción de líquidos	Unlock liquid absorption
+«{0}» ya está aprendido y desbloqueado	«{0}» is already learned and unlocked
+Movimiento: {0}	Move: {0}
+Vacío	Empty
+quitar el hueco	clear the slot
+no válido	not valid
+No hay movimientos aprendidos que puedan ir al anillo	No learned moves can go on the wheel
+No hay reacciones aprendidas que puedan ir al anillo	No learned reactions can go on the wheel
+Hueco {0} de movimientos	Move slot {0}
+Hueco {0} de reacciones	Reaction slot {0}
+Aprender todas las reacciones	Learn all reactions
+Sí, aprender {0} reacción	Yes, learn {0} reaction
+Sí, aprender {0} reacciones	Yes, learn {0} reactions
+ocupan huecos libres del anillo	they fill free wheel slots
+Cancelar	Cancel
+comida	food
+buceo	diving
+absorción	absorption
+efecto extra	extra effect
+Aprendido	Learned
+No aprendido	Not learned
+anillo {0}	wheel {0}
+Mov. {0}	Mov. {0}
+Reac. {0}	Reac. {0}
+— vacío —	— empty —
+Habilidades necesita un save 2.0.1 o 3.0.0 y los datos del juego (romfs/data).	Abilities needs a 2.0.1 or 3.0.0 save and the game data (romfs/data).
+Movimientos	Moves
+Reacciones	Reactions
+Ruedas	Wheels
+{0} cambia de vista	{0} switches view
+{0} de {1} movimientos aprendidos	{0} of {1} moves learned
+{0} de {1} reacciones aprendidas	{0} of {1} reactions learned
+8 huecos de movimientos y 24 de reacciones · A cambia un hueco	8 move slots and 24 reaction slots · A changes a slot
+Los datos del juego no traen reacciones públicas.	The game data has no public reactions.
+Nada que mostrar.	Nothing to show.
+aprender	learn
+aprender todas	learn all
+cambiar hueco	change slot
+acciones	actions
+vista	view
+vista movimientos	moves view
+Entrada {0}	Entry {0}
+Registrados	Registered
+Construidos	Built
+Aprendidas	Learned
+Conocidas	Known
+Vistos	Seen
+Descubiertos	Discovered
+No hay entradas en esta sección	No entries in this section
+{0}: nada que cambiar	{0}: nothing to change
+Catálogo: {0}	Catalogue: {0}
+No queda nada por completar en esta sección	Nothing left to complete in this section
+{0}: {1} entrada	{0}: {1} entry
+{0}: {1} entradas	{0}: {1} entries
+Marcar visto	Mark seen
+Marcar descubierto	Mark discovered
+{0} · {1}	{0} · {1}
+todo (al final del orden aprendido)	everything (at the end of the learned order)
+toda la sección	the whole section
+{0} pendiente	{0} pending
+{0} pendientes	{0} pending
+ · recetas al final	 · recipes at the end
+{0} ({1} entradas)	{0} ({1} entries)
+Buscar…	Search…
+Buscar en el catálogo (nombre o ID)	Search the catalogue (name or ID)
+Búsqueda «{0}»: {1} de {2} entradas	Search «{0}»: {1} of {2} entries
+Faltan los datos del juego (romfs:/data): {0}	Game data missing (romfs:/data): {0}
+No hay ningún save abierto.	No save is open.
+Este save ({0}) no guarda el catálogo: solo se edita en 2.0.1 o 3.0.0.	This save ({0}) does not store the catalogue: it can only be edited on 2.0.1 or 3.0.0.
+  ·  de {0}	  ·  of {0}
+Búsqueda: «{0}»  ·  {1} de {2}  ·  B la quita	Search: «{0}»  ·  {1} of {2}  ·  B clears it
+Ninguna entrada coincide con la búsqueda. Pulsa B para quitarla.	No entry matches the search. Press B to clear it.
+No hay entradas públicas en esta sección.	No public entries in this section.
+acción	action
+todo/buscar	all/search
+sección	section
+quitar búsqueda	clear search
+SCSHDAT.BIN quedó en un estado desconocido: revísalo desde el PC; reabre el save.	SCSHDAT.BIN was left in an unknown state: check it on the PC; reopen the save.
+Guardado parcial: SCSHDAT.BIN y CMNDAT.BIN no coinciden. Guarda de nuevo (+) o restaura desde el PC; no se pueden hacer más reinicios hasta reabrir el save.	Partial save: SCSHDAT.BIN and CMNDAT.BIN do not match. Save again (+) or restore from the PC; no more resets until the save is reopened.
+SCSHDAT.BIN en estado desconocido: reabre el save	SCSHDAT.BIN in an unknown state: reopen the save
+guardado parcial: completa el guardado o reabre el save	partial save: finish saving or reopen the save
+SCSHDAT.BIN quedó en un estado desconocido: reabre el save y revísalo desde el PC	SCSHDAT.BIN was left in an unknown state: reopen the save and check it on the PC
+Guardado parcial de fotos: guarda de nuevo (+) o restaura desde el PC antes de reiniciar	Partial photo save: save again (+) or restore from the PC before resetting
+Reiniciar borra fotos de SCSHDAT.BIN y su historial en CMNDAT.BIN: cierra el juego antes de guardar.	Resetting deletes photos from SCSHDAT.BIN and their history in CMNDAT.BIN: close the game before saving.
+Cargando fotos…	Loading photos…
+{0}  ·  SCSHDAT.BIN son 48 MB (2.0.1) u 82,7 MB (3.0.0) descomprimidos	{0}  ·  SCSHDAT.BIN is 48 MB (2.0.1) or 82.7 MB (3.0.0) uncompressed
+no se pudo leer SCSHDAT.BIN	could not read SCSHDAT.BIN
+No se pudieron cargar las fotos: {0}	Could not load the photos: {0}
+El save no tiene la tabla de retos: no se reinicia	The save has no photo op table: nothing is reset
+No se pudo reiniciar el reto: {0}	Could not reset the photo op: {0}
+Reto «{0}» reiniciado ({1} foto borrada). Cierra el juego antes de guardar.	Photo op «{0}» reset ({1} photo deleted). Close the game before saving.
+Reto «{0}» reiniciado ({1} fotos borradas). Cierra el juego antes de guardar.	Photo op «{0}» reset ({1} photos deleted). Close the game before saving.
+Reinicios de fotos deshechos	Photo resets undone
+Sí, reiniciar (borra {0} foto y lo marca pendiente)	Yes, reset (deletes {0} photo and marks it pending)
+Sí, reiniciar (borra {0} fotos y lo marca pendiente)	Yes, reset (deletes {0} photos and marks it pending)
+Sí, reiniciar (lo marca pendiente)	Yes, reset (marks it pending)
+Reiniciar reto	Reset photo op
+{0} foto	{0} photo
+{0} fotos	{0} photos
+nada que reiniciar	nothing to reset
+Reiniciar reto…	Reset photo op…
+Deshacer todos los reinicios	Undo all resets
+SCSHDAT e historial	SCSHDAT and history
+nada que deshacer	nothing to undo
+Retos de foto  ·  {0} de {1} completados	Photo ops  ·  {0} of {1} completed
+No se pudo cargar SCSHDAT.BIN	Could not load SCSHDAT.BIN
+Pulsa A para reintentar. Marcos y filtros (→) no necesitan este fichero.	Press A to retry. Frames and filters (→) do not need this file.
+Pulsa A para cargar las fotos.	Press A to load the photos.
+Completado	Completed
+Pendiente	Pending
+Sin retos públicos.	No public photo ops.
+Selecciona un reto.	Select a photo op.
+Reto {0}  ·  {1}  ·  {2}	Photo op {0}  ·  {1}  ·  {2}
+Sin foto	No photo
+Vista previa no disponible	Preview not available
+Reiniciar borra las fotos del reto en SCSHDAT.BIN y su historial en CMNDAT.BIN al guardar. Cierra el juego antes de guardar.	Resetting deletes the photo op photos in SCSHDAT.BIN and their history in CMNDAT.BIN when saving. Close the game before saving.
+Retos de foto	Photo ops
+Marcos y filtros	Frames and filters
+Marcos y filtros  ·  {0} estilos  ·  solo lectura	Frames and filters  ·  {0} styles  ·  read-only
+PokoHex tampoco los desbloquea: aquí solo se muestra si el save los tiene.	PokoHex does not unlock them either: this only shows what the save has.
+Filtro	Filter
+Marco	Frame
+Desbloqueado	Unlocked
+Bloqueado	Locked
+retos de foto	photo ops
+reintentar	retry
+cargar	load
+marcos y filtros	frames and filters
+Cambiar flags puede romper la partida o desbloquear cosas antes de tiempo. Haz un backup ZIP con − antes.	Changing flags can break the save or unlock things early. Make a ZIP backup with − first.
+Filtro: solo flags con nombre ({0} de {1} conocidos)	Filter: only named flags ({0} of {1} known)
+Filtro: todos los flags ({0} de {1})	Filter: all flags ({0} of {1})
+Buscar flag (número o nombre)	Search flag (number or name)
+Buscar: «{0}»  ·  {1} de {2} flags	Search: «{0}»  ·  {1} of {2} flags
+No se puede leer este flag en esta versión del save	Cannot read this flag on this save version
+{0} Pulsa A otra vez para cambiarlo.	{0} Press A again to change it.
+Flag #{0}: {1}	Flag #{0}: {1}
+Flag #{0} ({1}): {2}	Flag #{0} ({1}): {2}
+desactivado	disabled
+activado	enabled
+Los flags solo existen en los saves 2.0.1 y 3.0.0.	Flags only exist on 2.0.1 and 3.0.0 saves.
+Este save es {0} y no se puede editar aquí. PokoHex tampoco lo edita.	This save is {0} and cannot be edited here. PokoHex does not edit it either.
+ solo conocidos	 named only
+  ·  {0} de {1}	  ·  {0} of {1}
+  ·  Y ve todos	  ·  Y shows all
+  ·  B quita la búsqueda	  ·  B clears the search
+{0} flags  ·  {1} con nombre  ·  X busca  ·  Y ve todos	{0} flags  ·  {1} named  ·  X searches  ·  Y shows all
+Ningún flag coincide con el filtro. Pulsa Y para ver todos.	No flag matches the filter. Press Y to see all.
+Ningún flag coincide. Pulsa B para quitar la búsqueda.	No flag matches. Press B to clear the search.
+cambiar	change
+ver todos	see all
+solo conocidos	named only
+No hay ningún flag seleccionado	No flag is selected
+Pintura: {0}	Paint: {0}
+Color {0} de {1}	Color {0} of {1}
+Estampado (0 a 100; 0 = sin estampado)	Pattern (0 to 100; 0 = no pattern)
+Este objeto no admite estampados	This item does not support patterns
+Estampado sin cambios	Pattern unchanged
+Estampado quitado	Pattern removed
+Estampado: {0}	Pattern: {0}
+Color sin cambios	Color unchanged
+Color {0}: {1}	Color {0}: {1}
+Este objeto no se puede pintar	This item cannot be painted
+Estampado…	Pattern…
+Quitar pintura	Remove paint
+La ranura ya no tiene un objeto que se pueda pintar	The slot no longer holds a paintable item
+Pintura quitada	Paint removed
+La pestaña Fotos necesita un save 2.0.1 o 3.0.0.	The Photos tab needs a 2.0.1 or 3.0.0 save.
+Las fotos necesitan un save 2.0.1 o 3.0.0 y los datos del juego.	Photos need a 2.0.1 or 3.0.0 save and the game data.
+SCSHDAT.BIN es de otra versión que CMNDAT.BIN; no se abren las fotos.	SCSHDAT.BIN is from a different version than CMNDAT.BIN; photos are not opened.
